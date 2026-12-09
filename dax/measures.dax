@@ -1,0 +1,363 @@
+// All measures in the model, copied out of the TMDL files so they're easy to read on GitHub.
+// The source of truth is powerbi/IndiaDigitalPayments.SemanticModel/definition/tables/*.tmdl
+
+// ===== Payments ====================================================
+
+// folder: Core, format: #,0
+[Transactions] =
+    SUM ( Payments[Txn Count] )
+
+// folder: Core, format: "₹"#,0
+[Transaction Value] =
+    SUM ( Payments[Txn Value INR] )
+
+// folder: Core, format: "₹"#,0
+[Avg Ticket Size] =
+    DIVIDE ( [Transaction Value], [Transactions] )
+
+// Last quarter with data in the current filter context. Users and merchants are running totals, so they are read at this quarter instead of being summed.
+// folder: Helpers, format: dd mmm yyyy
+[Latest Quarter Date] =
+    MAX ( Payments[Quarter Start] )
+
+// folder: Helpers
+[Latest Quarter] =
+    VAR q = [Latest Quarter Date]
+    RETURN
+        IF ( NOT ISBLANK ( q ), "Q" & ROUNDUP ( MONTH ( q ) / 3, 0 ) & " " & YEAR ( q ) )
+
+// folder: Core, format: #,0
+[Registered Users] =
+    VAR q = [Latest Quarter Date]
+    RETURN
+        CALCULATE ( SUM ( Payments[Registered Users] ), Payments[Quarter Start] = q )
+
+// folder: Core, format: #,0
+[Registered Merchants] =
+    VAR q = [Latest Quarter Date]
+    RETURN
+        CALCULATE ( SUM ( Payments[Registered Merchants] ), Payments[Quarter Start] = q )
+
+// Average of (transactions / registered users) across the quarters in view
+// folder: Core, format: #,0.0
+[Txns per User (Qtr)] =
+    AVERAGEX (
+        VALUES ( 'Date'[Year Quarter No] ),
+        DIVIDE ( [Transactions], [Registered Users] )
+    )
+
+// folder: Core, format: #,0.0
+[Merchants per 1K Users] =
+    VAR Users = [Registered Users]
+    RETURN
+        IF ( Users > 0, DIVIDE ( [Registered Merchants], Users ) * 1000 )
+
+// folder: Display Units, format: #,0.00
+[Value (₹ lakh cr)] =
+    DIVIDE ( [Transaction Value], 1E12 )
+
+// folder: Display Units, format: #,0
+[Value (₹ cr)] =
+    DIVIDE ( [Transaction Value], 1E7 )
+
+// folder: Display Units, format: #,0.00
+[Transactions (cr)] =
+    DIVIDE ( [Transactions], 1E7 )
+
+// folder: Display Units, format: #,0.00
+[Users (cr)] =
+    DIVIDE ( [Registered Users], 1E7 )
+
+// folder: Display Units, format: #,0.0
+[Merchants (lakh)] =
+    DIVIDE ( [Registered Merchants], 1E5 )
+
+// folder: Latest Quarter, format: "₹"#,0
+[Value (Latest Qtr)] =
+    VAR q = [Latest Quarter Date]
+    RETURN
+        CALCULATE ( [Transaction Value], 'Date'[Date] = q )
+
+// folder: Latest Quarter, format: "₹"#,0
+[Value (Same Qtr LY)] =
+    VAR q = [Latest Quarter Date]
+    RETURN
+        CALCULATE ( [Transaction Value], REMOVEFILTERS ( 'Date' ), 'Date'[Date] = EDATE ( q, -12 ) )
+
+// folder: Latest Quarter, format: +0.0%;-0.0%;0.0%
+[Value YoY % (Latest Qtr)] =
+    VAR Cur = [Value (Latest Qtr)]
+    VAR LY = [Value (Same Qtr LY)]
+    RETURN
+        IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
+
+// folder: Latest Quarter, format: #,0
+[Transactions (Latest Qtr)] =
+    VAR q = [Latest Quarter Date]
+    RETURN
+        CALCULATE ( [Transactions], 'Date'[Date] = q )
+
+// folder: Latest Quarter, format: #,0
+[Transactions (Same Qtr LY)] =
+    VAR q = [Latest Quarter Date]
+    RETURN
+        CALCULATE ( [Transactions], REMOVEFILTERS ( 'Date' ), 'Date'[Date] = EDATE ( q, -12 ) )
+
+// folder: Latest Quarter, format: +0.0%;-0.0%;0.0%
+[Transactions YoY % (Latest Qtr)] =
+    VAR Cur = [Transactions (Latest Qtr)]
+    VAR LY = [Transactions (Same Qtr LY)]
+    RETURN
+        IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
+
+// folder: Latest Quarter, format: "₹"#,0
+[Avg Ticket (Latest Qtr)] =
+    DIVIDE ( [Value (Latest Qtr)], [Transactions (Latest Qtr)] )
+
+// folder: Latest Quarter, format: +0.0%;-0.0%;0.0%
+[Avg Ticket YoY % (Latest Qtr)] =
+    VAR Cur = [Avg Ticket (Latest Qtr)]
+    VAR LY = DIVIDE ( [Value (Same Qtr LY)], [Transactions (Same Qtr LY)] )
+    RETURN
+        IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
+
+// folder: Latest Quarter, format: #,0
+[Users (Same Qtr LY)] =
+    VAR q = [Latest Quarter Date]
+    RETURN
+        CALCULATE ( SUM ( Payments[Registered Users] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
+
+// folder: Latest Quarter, format: +0.0%;-0.0%;0.0%
+[Users YoY % (Latest Qtr)] =
+    VAR Cur = [Registered Users]
+    VAR LY = [Users (Same Qtr LY)]
+    RETURN
+        IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
+
+// folder: Latest Quarter, format: #,0
+[Merchants (Same Qtr LY)] =
+    VAR q = [Latest Quarter Date]
+    RETURN
+        CALCULATE ( SUM ( Payments[Registered Merchants] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
+
+// folder: Latest Quarter, format: +0.0%;-0.0%;0.0%
+[Merchants YoY % (Latest Qtr)] =
+    VAR Cur = [Registered Merchants]
+    VAR LY = [Merchants (Same Qtr LY)]
+    RETURN
+        IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
+
+// folder: Latest Quarter, format: "₹"#,0.00" lakh cr"
+[Value Latest Qtr (₹ lakh cr)] =
+    DIVIDE ( [Value (Latest Qtr)], 1E12 )
+
+// folder: Latest Quarter, format: #,0" cr"
+[Transactions Latest Qtr (cr)] =
+    DIVIDE ( [Transactions (Latest Qtr)], 1E7 )
+
+// folder: Latest Quarter, format: #,0.0" cr"
+[Users Latest Qtr (cr)] =
+    DIVIDE ( [Registered Users], 1E7 )
+
+// folder: Latest Quarter, format: #,0.00" cr"
+[Merchants Latest Qtr (cr)] =
+    DIVIDE ( [Registered Merchants], 1E7 )
+
+// folder: Labels
+[Value YoY Label] =
+    VAR Chg = [Value YoY % (Latest Qtr)]
+    RETURN
+        IF ( ISBLANK ( Chg ), "no data for a year earlier", IF ( Chg >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Chg ), "0.0%" ) & " vs same quarter last year" )
+
+// folder: Labels
+[Transactions YoY Label] =
+    VAR Chg = [Transactions YoY % (Latest Qtr)]
+    RETURN
+        IF ( ISBLANK ( Chg ), "no data for a year earlier", IF ( Chg >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Chg ), "0.0%" ) & " vs same quarter last year" )
+
+// folder: Labels
+[Avg Ticket YoY Label] =
+    VAR Chg = [Avg Ticket YoY % (Latest Qtr)]
+    RETURN
+        IF ( ISBLANK ( Chg ), "no data for a year earlier", IF ( Chg >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Chg ), "0.0%" ) & " vs same quarter last year" )
+
+// folder: Labels
+[Users YoY Label] =
+    VAR Chg = [Users YoY % (Latest Qtr)]
+    RETURN
+        IF ( ISBLANK ( Chg ), "no data for a year earlier", IF ( Chg >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Chg ), "0.0%" ) & " vs same quarter last year" )
+
+// folder: Labels
+[Merchants YoY Label] =
+    VAR Chg = [Merchants YoY % (Latest Qtr)]
+    RETURN
+        IF ( ISBLANK ( Chg ), "no data for a year earlier", IF ( Chg >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Chg ), "0.0%" ) & " vs same quarter last year" )
+
+// folder: Labels
+[Period Label] =
+    VAR FirstQ = MIN ( Payments[Quarter Start] )
+    VAR LastQ = [Latest Quarter Date]
+    RETURN
+        IF (
+            NOT ISBLANK ( LastQ ),
+            "Q" & ROUNDUP ( MONTH ( FirstQ ) / 3, 0 ) & " " & YEAR ( FirstQ ) & " to Q" & ROUNDUP ( MONTH ( LastQ ) / 3, 0 ) & " " & YEAR ( LastQ )
+                & "  |  cards show " & [Latest Quarter]
+        )
+
+// Same period one year back, limited to quarters that actually have data, so a part-year 2026 is compared with the same quarters of 2025
+// folder: Time Intelligence, format: "₹"#,0
+[Value PY] =
+    VAR LastDataDay = EOMONTH ( CALCULATE ( MAX ( Payments[Quarter Start] ), REMOVEFILTERS () ), 2 )
+    VAR DatesWithData = FILTER ( VALUES ( 'Date'[Date] ), 'Date'[Date] <= LastDataDay )
+    RETURN
+        IF ( NOT ISBLANK ( [Transaction Value] ), CALCULATE ( [Transaction Value], SAMEPERIODLASTYEAR ( DatesWithData ) ) )
+
+// folder: Time Intelligence, format: +0.0%;-0.0%;0.0%
+[Value YoY %] =
+    VAR PY = [Value PY]
+    RETURN
+        IF ( NOT ISBLANK ( PY ), DIVIDE ( [Transaction Value] - PY, PY ) )
+
+// folder: Time Intelligence, format: #,0
+[Transactions PY] =
+    VAR LastDataDay = EOMONTH ( CALCULATE ( MAX ( Payments[Quarter Start] ), REMOVEFILTERS () ), 2 )
+    VAR DatesWithData = FILTER ( VALUES ( 'Date'[Date] ), 'Date'[Date] <= LastDataDay )
+    RETURN
+        IF ( NOT ISBLANK ( [Transactions] ), CALCULATE ( [Transactions], SAMEPERIODLASTYEAR ( DatesWithData ) ) )
+
+// folder: Time Intelligence, format: +0.0%;-0.0%;0.0%
+[Transactions YoY %] =
+    VAR PY = [Transactions PY]
+    RETURN
+        IF ( NOT ISBLANK ( PY ), DIVIDE ( [Transactions] - PY, PY ) )
+
+// folder: Time Intelligence, format: +0.0%;-0.0%;0.0%
+[Value QoQ %] =
+    VAR PQ = CALCULATE ( [Transaction Value], DATEADD ( 'Date'[Date], -1, QUARTER ) )
+    RETURN
+        IF ( NOT ISBLANK ( PQ ) && NOT ISBLANK ( [Transaction Value] ), DIVIDE ( [Transaction Value] - PQ, PQ ) )
+
+// Fiscal year to date, Indian FY ending 31 March
+// folder: Time Intelligence, format: "₹"#,0
+[Value FYTD] =
+    IF ( NOT ISBLANK ( [Transaction Value] ), TOTALYTD ( [Transaction Value], 'Date'[Date], "3/31" ) )
+
+// folder: Time Intelligence, format: "₹"#,0
+[Value Rolling 4Q] =
+    VAR LastDay = MAX ( 'Date'[Date] )
+    RETURN
+        IF ( NOT ISBLANK ( [Transaction Value] ), CALCULATE ( [Transaction Value], DATESINPERIOD ( 'Date'[Date], LastDay, -12, MONTH ) ) )
+
+// folder: Time Intelligence, format: #,0.00
+[Value Rolling 4Q (₹ lakh cr)] =
+    DIVIDE ( [Value Rolling 4Q], 1E12 )
+
+// folder: Share & Rank, format: 0.0%
+[Value Share of India] =
+    DIVIDE (
+        [Transaction Value],
+        CALCULATE ( [Transaction Value], REMOVEFILTERS ( 'State' ), REMOVEFILTERS ( 'District' ) )
+    )
+
+// folder: Share & Rank, format: 0
+[State Rank] =
+    IF ( HASONEVALUE ( 'State'[State] ), RANKX ( ALLSELECTED ( 'State'[State] ), [Transaction Value] ) )
+
+// folder: Share & Rank, format: 0.0%
+[Top 10 Districts Share] =
+    VAR Total = [Transaction Value]
+    VAR Top10 = TOPN ( 10, VALUES ( 'District'[District] ), [Transaction Value] )
+    RETURN
+        DIVIDE ( SUMX ( Top10, [Transaction Value] ), Total )
+
+// How many of the biggest districts it takes to cover half of the transaction value in view
+// folder: Share & Rank, format: #,0
+[Districts for Half the Value] =
+    VAR Half = [Transaction Value] / 2
+    VAR ByDistrict =
+        FILTER ( ADDCOLUMNS ( VALUES ( 'District'[District] ), "@Value", [Transaction Value] ), [@Value] > 0 )
+    VAR Running =
+        ADDCOLUMNS (
+            ByDistrict,
+            "@Cumulative",
+                VAR ThisValue = [@Value]
+                RETURN SUMX ( FILTER ( ByDistrict, [@Value] >= ThisValue ), [@Value] )
+        )
+    RETURN
+        IF ( NOT ISBLANK ( Half ), COUNTROWS ( FILTER ( Running, [@Cumulative] < Half ) ) + 1 )
+
+// folder: Share & Rank, format: #,0
+[Districts with Payments] =
+    CALCULATE ( DISTINCTCOUNT ( Payments[District Key] ), Payments[Txn Count] > 0 )
+
+// ===== Category Payments ===========================================
+
+// folder: Payment Mix, format: #,0
+[Category Txns] =
+    SUM ( 'Category Payments'[Txn Count] )
+
+// folder: Payment Mix, format: #,0.00
+[Category Txns (cr)] =
+    DIVIDE ( [Category Txns], 1E7 )
+
+// Share of the category in all transactions of the current filter context
+// folder: Payment Mix, format: 0.0%
+[Category Share] =
+    DIVIDE (
+        [Category Txns],
+        CALCULATE ( [Category Txns], REMOVEFILTERS ( 'Category Payments'[Category] ) )
+    )
+
+// folder: Payment Mix, format: 0.0%
+[Retail Share] =
+    DIVIDE (
+        CALCULATE ( [Category Txns], 'Category Payments'[Category] = "Retail" ),
+        CALCULATE ( [Category Txns], REMOVEFILTERS ( 'Category Payments'[Category] ) )
+    )
+
+// folder: Payment Mix, format: 0.0%
+[P2P Share] =
+    DIVIDE (
+        CALCULATE ( [Category Txns], 'Category Payments'[Category] = "P2P" ),
+        CALCULATE ( [Category Txns], REMOVEFILTERS ( 'Category Payments'[Category] ) )
+    )
+
+// folder: Payment Mix, format: 0.0%
+[Utility Share] =
+    DIVIDE (
+        CALCULATE ( [Category Txns], 'Category Payments'[Category] = "Utility" ),
+        CALCULATE ( [Category Txns], REMOVEFILTERS ( 'Category Payments'[Category] ) )
+    )
+
+// folder: Payment Mix, format: dd mmm yyyy
+[Mix Latest Quarter Date] =
+    MAX ( 'Category Payments'[Quarter Start] )
+
+// folder: Payment Mix, format: 0.0%
+[Retail Share (Latest Qtr)] =
+    VAR q = [Mix Latest Quarter Date]
+    RETURN
+        CALCULATE ( [Retail Share], 'Date'[Date] = q )
+
+// folder: Payment Mix, format: 0.0%
+[P2P Share (Latest Qtr)] =
+    VAR q = [Mix Latest Quarter Date]
+    RETURN
+        CALCULATE ( [P2P Share], 'Date'[Date] = q )
+
+// folder: Payment Mix, format: 0.0%
+[Utility Share (Latest Qtr)] =
+    VAR q = [Mix Latest Quarter Date]
+    RETURN
+        CALCULATE ( [Utility Share], 'Date'[Date] = q )
+
+// Change in retail share against the same quarter a year earlier, in percentage points
+// folder: Payment Mix, format: +0.0" pp";-0.0" pp";0.0" pp"
+[Retail Share Change YoY (pp)] =
+    VAR q = [Mix Latest Quarter Date]
+    VAR CurrentShare = CALCULATE ( [Retail Share], 'Date'[Date] = q )
+    VAR LastYearShare =
+        CALCULATE ( [Retail Share], REMOVEFILTERS ( 'Date' ), 'Date'[Date] = EDATE ( q, -12 ) )
+    RETURN
+        IF ( NOT ISBLANK ( LastYearShare ), ( CurrentShare - LastYearShare ) * 100 )
+
