@@ -1,0 +1,791 @@
+district_key,district_name,district_label,state_code,first_quarter,last_quarter
+AN|Nicobar,Nicobar,Nicobar (AN),AN,2018-01-01,2026-07-01
+AN|North and Middle Andaman,North and Middle Andaman,North and Middle Andaman (AN),AN,2018-01-01,2026-07-01
+AN|South Andaman,South Andaman,South Andaman (AN),AN,2018-01-01,2026-07-01
+AP|Alluri Sitharama Raju,Alluri Sitharama Raju,Alluri Sitharama Raju (AP),AP,2018-01-01,2026-07-01
+AP|Anakapalli,Anakapalli,Anakapalli (AP),AP,2018-01-01,2026-07-01
+AP|Ananthapuramu,Ananthapuramu,Ananthapuramu (AP),AP,2018-01-01,2026-07-01
+AP|Annamayya,Annamayya,Annamayya (AP),AP,2018-01-01,2026-07-01
+AP|Bapatla,Bapatla,Bapatla (AP),AP,2018-01-01,2026-07-01
+AP|Chittoor,Chittoor,Chittoor (AP),AP,2018-01-01,2026-07-01
+AP|Dr Br Ambedkar Konaseema,Dr Br Ambedkar Konaseema,Dr Br Ambedkar Konaseema (AP),AP,2018-01-01,2026-07-01
+AP|East Godavari,East Godavari,East Godavari (AP),AP,2018-01-01,2026-07-01
+AP|Eluru,Eluru,Eluru (AP),AP,2018-01-01,2026-07-01
+AP|Guntur,Guntur,Guntur (AP),AP,2018-01-01,2026-07-01
+AP|Kakinada,Kakinada,Kakinada (AP),AP,2018-01-01,2026-07-01
+AP|Krishna,Krishna,Krishna (AP),AP,2018-01-01,2026-07-01
+AP|Kurnool,Kurnool,Kurnool (AP),AP,2018-01-01,2026-07-01
+AP|Markapuram,Markapuram,Markapuram (AP),AP,2026-07-01,2026-07-01
+AP|NTR,NTR,NTR (AP),AP,2018-01-01,2026-07-01
+AP|Nandyal,Nandyal,Nandyal (AP),AP,2018-01-01,2026-07-01
+AP|Palnadu,Palnadu,Palnadu (AP),AP,2018-01-01,2026-07-01
+AP|Parvathipuram Manyam,Parvathipuram Manyam,Parvathipuram Manyam (AP),AP,2018-01-01,2026-07-01
+AP|Polavaram,Polavaram,Polavaram (AP),AP,2026-07-01,2026-07-01
+AP|Prakasam,Prakasam,Prakasam (AP),AP,2018-01-01,2026-07-01
+AP|Sri Potti Sriramulu Nellore,Sri Potti Sriramulu Nellore,Sri Potti Sriramulu Nellore (AP),AP,2018-01-01,2026-07-01
+AP|Sri Sathyasai,Sri Sathyasai,Sri Sathyasai (AP),AP,2018-01-01,2026-07-01
+AP|Srikakulam,Srikakulam,Srikakulam (AP),AP,2018-01-01,2026-07-01
+AP|Tirupati,Tirupati,Tirupati (AP),AP,2018-01-01,2026-07-01
+AP|Visakhapatnam,Visakhapatnam,Visakhapatnam (AP),AP,2018-01-01,2026-07-01
+AP|Vizianagaram,Vizianagaram,Vizianagaram (AP),AP,2018-01-01,2026-07-01
+AP|West Godavari,West Godavari,West Godavari (AP),AP,2018-01-01,2026-07-01
+AP|YSR Kadapa,YSR Kadapa,YSR Kadapa (AP),AP,2018-01-01,2026-07-01
+AR|Anjaw,Anjaw,Anjaw (AR),AR,2018-01-01,2026-07-01
+AR|Bichom,Bichom,Bichom (AR),AR,2018-01-01,2026-07-01
+AR|Changlang,Changlang,Changlang (AR),AR,2018-01-01,2026-07-01
+AR|Dibang Valley,Dibang Valley,Dibang Valley (AR),AR,2018-01-01,2026-07-01
+AR|East Kameng,East Kameng,East Kameng (AR),AR,2018-01-01,2026-07-01
+AR|East Siang,East Siang,East Siang (AR),AR,2018-01-01,2026-07-01
+AR|Itanagar Capital Complex,Itanagar Capital Complex,Itanagar Capital Complex (AR),AR,2018-01-01,2026-07-01
+AR|Kamle,Kamle,Kamle (AR),AR,2018-01-01,2026-07-01
+AR|Keyi Panyor,Keyi Panyor,Keyi Panyor (AR),AR,2018-01-01,2026-07-01
+AR|Kra Daadi,Kra Daadi,Kra Daadi (AR),AR,2018-01-01,2026-07-01
+AR|Kurung Kumey,Kurung Kumey,Kurung Kumey (AR),AR,2018-01-01,2026-07-01
+AR|Lepa Rada,Lepa Rada,Lepa Rada (AR),AR,2018-01-01,2026-07-01
+AR|Lohit,Lohit,Lohit (AR),AR,2018-01-01,2026-07-01
+AR|Longding,Longding,Longding (AR),AR,2018-01-01,2026-07-01
+AR|Lower Dibang Valley,Lower Dibang Valley,Lower Dibang Valley (AR),AR,2018-01-01,2026-07-01
+AR|Lower Siang,Lower Siang,Lower Siang (AR),AR,2018-01-01,2026-07-01
+AR|Lower Subansiri,Lower Subansiri,Lower Subansiri (AR),AR,2018-01-01,2026-07-01
+AR|Namsai,Namsai,Namsai (AR),AR,2018-01-01,2026-07-01
+AR|Pakke Kessang,Pakke Kessang,Pakke Kessang (AR),AR,2018-01-01,2026-07-01
+AR|Papum Pare,Papum Pare,Papum Pare (AR),AR,2018-01-01,2026-07-01
+AR|Shi Yomi,Shi Yomi,Shi Yomi (AR),AR,2018-01-01,2026-07-01
+AR|Siang,Siang,Siang (AR),AR,2018-01-01,2026-07-01
+AR|Tawang,Tawang,Tawang (AR),AR,2018-01-01,2026-07-01
+AR|Tirap,Tirap,Tirap (AR),AR,2018-01-01,2026-07-01
+AR|Upper Siang,Upper Siang,Upper Siang (AR),AR,2018-01-01,2026-07-01
+AR|Upper Subansiri,Upper Subansiri,Upper Subansiri (AR),AR,2018-01-01,2026-07-01
+AR|West Kameng,West Kameng,West Kameng (AR),AR,2018-01-01,2026-07-01
+AR|West Siang,West Siang,West Siang (AR),AR,2018-01-01,2026-07-01
+AS|Bajali,Bajali,Bajali (AS),AS,2018-01-01,2026-07-01
+AS|Baksa,Baksa,Baksa (AS),AS,2018-01-01,2026-07-01
+AS|Barpeta,Barpeta,Barpeta (AS),AS,2018-01-01,2026-07-01
+AS|Biswanath,Biswanath,Biswanath (AS),AS,2018-01-01,2026-07-01
+AS|Bongaigaon,Bongaigaon,Bongaigaon (AS),AS,2018-01-01,2026-07-01
+AS|Cachar,Cachar,Cachar (AS),AS,2018-01-01,2026-07-01
+AS|Charaideo,Charaideo,Charaideo (AS),AS,2018-01-01,2026-07-01
+AS|Chirang,Chirang,Chirang (AS),AS,2018-01-01,2026-07-01
+AS|Darrang,Darrang,Darrang (AS),AS,2018-01-01,2026-07-01
+AS|Dhemaji,Dhemaji,Dhemaji (AS),AS,2018-01-01,2026-07-01
+AS|Dhubri,Dhubri,Dhubri (AS),AS,2018-01-01,2026-07-01
+AS|Dibrugarh,Dibrugarh,Dibrugarh (AS),AS,2018-01-01,2026-07-01
+AS|Dima Hasao,Dima Hasao,Dima Hasao (AS),AS,2018-01-01,2026-07-01
+AS|Goalpara,Goalpara,Goalpara (AS),AS,2018-01-01,2026-07-01
+AS|Golaghat,Golaghat,Golaghat (AS),AS,2018-01-01,2026-07-01
+AS|Hailakandi,Hailakandi,Hailakandi (AS),AS,2018-01-01,2026-07-01
+AS|Hojai,Hojai,Hojai (AS),AS,2018-01-01,2026-07-01
+AS|Jorhat,Jorhat,Jorhat (AS),AS,2018-01-01,2026-07-01
+AS|Kamrup,Kamrup,Kamrup (AS),AS,2018-01-01,2026-07-01
+AS|Kamrup Metropolitan,Kamrup Metropolitan,Kamrup Metropolitan (AS),AS,2018-01-01,2026-07-01
+AS|Karbi Anglong,Karbi Anglong,Karbi Anglong (AS),AS,2018-01-01,2026-07-01
+AS|Kokrajhar,Kokrajhar,Kokrajhar (AS),AS,2018-01-01,2026-07-01
+AS|Lakhimpur,Lakhimpur,Lakhimpur (AS),AS,2018-01-01,2026-07-01
+AS|Majuli,Majuli,Majuli (AS),AS,2018-01-01,2026-07-01
+AS|Morigaon,Morigaon,Morigaon (AS),AS,2018-01-01,2026-07-01
+AS|Nagaon,Nagaon,Nagaon (AS),AS,2018-01-01,2026-07-01
+AS|Nalbari,Nalbari,Nalbari (AS),AS,2018-01-01,2026-07-01
+AS|Sivasagar,Sivasagar,Sivasagar (AS),AS,2018-01-01,2026-07-01
+AS|Sonitpur,Sonitpur,Sonitpur (AS),AS,2018-01-01,2026-07-01
+AS|South Salmara Mankachar,South Salmara Mankachar,South Salmara Mankachar (AS),AS,2018-01-01,2026-07-01
+AS|Sribhumi,Sribhumi,Sribhumi (AS),AS,2018-01-01,2026-07-01
+AS|Tamulpur,Tamulpur,Tamulpur (AS),AS,2018-01-01,2026-07-01
+AS|Tinsukia,Tinsukia,Tinsukia (AS),AS,2018-01-01,2026-07-01
+AS|Udalguri,Udalguri,Udalguri (AS),AS,2018-01-01,2026-07-01
+AS|West Karbi Anglong,West Karbi Anglong,West Karbi Anglong (AS),AS,2018-01-01,2026-07-01
+BR|Araria,Araria,Araria (BR),BR,2018-01-01,2026-07-01
+BR|Arwal,Arwal,Arwal (BR),BR,2018-01-01,2026-07-01
+BR|Aurangabad,Aurangabad,Aurangabad (BR),BR,2018-01-01,2026-07-01
+BR|Banka,Banka,Banka (BR),BR,2018-01-01,2026-07-01
+BR|Begusarai,Begusarai,Begusarai (BR),BR,2018-01-01,2026-07-01
+BR|Bhagalpur,Bhagalpur,Bhagalpur (BR),BR,2018-01-01,2026-07-01
+BR|Bhojpur,Bhojpur,Bhojpur (BR),BR,2018-01-01,2026-07-01
+BR|Buxar,Buxar,Buxar (BR),BR,2018-01-01,2026-07-01
+BR|Darbhanga,Darbhanga,Darbhanga (BR),BR,2018-01-01,2026-07-01
+BR|Gaya,Gaya,Gaya (BR),BR,2018-01-01,2026-07-01
+BR|Gopalganj,Gopalganj,Gopalganj (BR),BR,2018-01-01,2026-07-01
+BR|Jamui,Jamui,Jamui (BR),BR,2018-01-01,2026-07-01
+BR|Jehanabad,Jehanabad,Jehanabad (BR),BR,2018-01-01,2026-07-01
+BR|Kaimur,Kaimur,Kaimur (BR),BR,2018-01-01,2026-07-01
+BR|Katihar,Katihar,Katihar (BR),BR,2018-01-01,2026-07-01
+BR|Khagaria,Khagaria,Khagaria (BR),BR,2018-01-01,2026-07-01
+BR|Kishanganj,Kishanganj,Kishanganj (BR),BR,2018-01-01,2026-07-01
+BR|Lakhisarai,Lakhisarai,Lakhisarai (BR),BR,2018-01-01,2026-07-01
+BR|Madhepura,Madhepura,Madhepura (BR),BR,2018-01-01,2026-07-01
+BR|Madhubani,Madhubani,Madhubani (BR),BR,2018-01-01,2026-07-01
+BR|Munger,Munger,Munger (BR),BR,2018-01-01,2026-07-01
+BR|Muzaffarpur,Muzaffarpur,Muzaffarpur (BR),BR,2018-01-01,2026-07-01
+BR|Nalanda,Nalanda,Nalanda (BR),BR,2018-01-01,2026-07-01
+BR|Nawada,Nawada,Nawada (BR),BR,2018-01-01,2026-07-01
+BR|Pashchim Champaran,Pashchim Champaran,Pashchim Champaran (BR),BR,2018-01-01,2026-07-01
+BR|Patna,Patna,Patna (BR),BR,2018-01-01,2026-07-01
+BR|Purbi Champaran,Purbi Champaran,Purbi Champaran (BR),BR,2018-01-01,2026-07-01
+BR|Purnea,Purnea,Purnea (BR),BR,2018-01-01,2026-07-01
+BR|Rohtas,Rohtas,Rohtas (BR),BR,2018-01-01,2026-07-01
+BR|Saharsa,Saharsa,Saharsa (BR),BR,2018-01-01,2026-07-01
+BR|Samastipur,Samastipur,Samastipur (BR),BR,2018-01-01,2026-07-01
+BR|Saran,Saran,Saran (BR),BR,2018-01-01,2026-07-01
+BR|Sheikhpura,Sheikhpura,Sheikhpura (BR),BR,2018-01-01,2026-07-01
+BR|Sheohar,Sheohar,Sheohar (BR),BR,2018-01-01,2026-07-01
+BR|Sitamarhi,Sitamarhi,Sitamarhi (BR),BR,2018-01-01,2026-07-01
+BR|Siwan,Siwan,Siwan (BR),BR,2018-01-01,2026-07-01
+BR|Supaul,Supaul,Supaul (BR),BR,2018-01-01,2026-07-01
+BR|Vaishali,Vaishali,Vaishali (BR),BR,2018-01-01,2026-07-01
+CG|Balod,Balod,Balod (CG),CG,2018-01-01,2026-07-01
+CG|Balodabazar Bhatapara,Balodabazar Bhatapara,Balodabazar Bhatapara (CG),CG,2018-01-01,2026-07-01
+CG|Balrampur Ramanujganj,Balrampur Ramanujganj,Balrampur Ramanujganj (CG),CG,2018-01-01,2026-07-01
+CG|Bastar,Bastar,Bastar (CG),CG,2018-01-01,2026-07-01
+CG|Bemetara,Bemetara,Bemetara (CG),CG,2018-01-01,2026-07-01
+CG|Bijapur,Bijapur,Bijapur (CG),CG,2018-01-01,2026-07-01
+CG|Bilaspur,Bilaspur,Bilaspur (CG),CG,2018-01-01,2026-07-01
+CG|Dantewada,Dantewada,Dantewada (CG),CG,2018-01-01,2026-07-01
+CG|Dhamtari,Dhamtari,Dhamtari (CG),CG,2018-01-01,2026-07-01
+CG|Durg,Durg,Durg (CG),CG,2018-01-01,2026-07-01
+CG|Gariaband,Gariaband,Gariaband (CG),CG,2018-01-01,2026-07-01
+CG|Gaurela Pendra Marwahi,Gaurela Pendra Marwahi,Gaurela Pendra Marwahi (CG),CG,2018-01-01,2026-07-01
+CG|Janjgir Champa,Janjgir Champa,Janjgir Champa (CG),CG,2018-01-01,2026-07-01
+CG|Jashpur,Jashpur,Jashpur (CG),CG,2018-01-01,2026-07-01
+CG|Kabirdham,Kabirdham,Kabirdham (CG),CG,2018-01-01,2026-07-01
+CG|Khairagarh Chhuikhadan Gandai,Khairagarh Chhuikhadan Gandai,Khairagarh Chhuikhadan Gandai (CG),CG,2018-01-01,2026-07-01
+CG|Kondagaon,Kondagaon,Kondagaon (CG),CG,2018-01-01,2026-07-01
+CG|Korba,Korba,Korba (CG),CG,2018-01-01,2026-07-01
+CG|Korea,Korea,Korea (CG),CG,2018-01-01,2026-07-01
+CG|Mahasamund,Mahasamund,Mahasamund (CG),CG,2018-01-01,2026-07-01
+CG|Manendragarh Chirmiri Bharatpur,Manendragarh Chirmiri Bharatpur,Manendragarh Chirmiri Bharatpur (CG),CG,2018-01-01,2026-07-01
+CG|Mohla Manpur Ambagarh Chouki,Mohla Manpur Ambagarh Chouki,Mohla Manpur Ambagarh Chouki (CG),CG,2018-01-01,2026-07-01
+CG|Mungeli,Mungeli,Mungeli (CG),CG,2018-01-01,2026-07-01
+CG|Narayanpur,Narayanpur,Narayanpur (CG),CG,2018-01-01,2026-07-01
+CG|North Bastar Kanker,North Bastar Kanker,North Bastar Kanker (CG),CG,2018-01-01,2026-07-01
+CG|Raigarh,Raigarh,Raigarh (CG),CG,2018-01-01,2026-07-01
+CG|Raipur,Raipur,Raipur (CG),CG,2018-01-01,2026-07-01
+CG|Rajnandgaon,Rajnandgaon,Rajnandgaon (CG),CG,2018-01-01,2026-07-01
+CG|Sakti,Sakti,Sakti (CG),CG,2018-01-01,2026-07-01
+CG|Sarangarh Bilaigarh,Sarangarh Bilaigarh,Sarangarh Bilaigarh (CG),CG,2018-01-01,2026-07-01
+CG|Sukma,Sukma,Sukma (CG),CG,2018-01-01,2026-07-01
+CG|Surajpur,Surajpur,Surajpur (CG),CG,2018-01-01,2026-07-01
+CG|Surguja,Surguja,Surguja (CG),CG,2018-01-01,2026-07-01
+CH|Chandigarh,Chandigarh,Chandigarh (CH),CH,2018-01-01,2026-07-01
+DH|Dadra and Nagar Haveli,Dadra and Nagar Haveli,Dadra and Nagar Haveli (DH),DH,2018-01-01,2026-07-01
+DH|Daman,Daman,Daman (DH),DH,2018-01-01,2026-07-01
+DH|Diu,Diu,Diu (DH),DH,2018-01-01,2026-07-01
+DL|Central,Central,Central (DL),DL,2018-01-01,2026-07-01
+DL|Central North,Central North,Central North (DL),DL,2026-07-01,2026-07-01
+DL|East,East,East (DL),DL,2018-01-01,2026-07-01
+DL|New Delhi,New Delhi,New Delhi (DL),DL,2018-01-01,2026-07-01
+DL|North,North,North (DL),DL,2018-01-01,2026-07-01
+DL|North East,North East,North East (DL),DL,2018-01-01,2026-07-01
+DL|North West,North West,North West (DL),DL,2018-01-01,2026-07-01
+DL|Old Delhi,Old Delhi,Old Delhi (DL),DL,2026-07-01,2026-07-01
+DL|Outer North,Outer North,Outer North (DL),DL,2026-07-01,2026-07-01
+DL|Shahdara,Shahdara,Shahdara (DL),DL,2018-01-01,2026-04-01
+DL|South,South,South (DL),DL,2018-01-01,2026-07-01
+DL|South East,South East,South East (DL),DL,2018-01-01,2026-07-01
+DL|South West,South West,South West (DL),DL,2018-01-01,2026-07-01
+DL|West,West,West (DL),DL,2018-01-01,2026-07-01
+GA|Kushavati,Kushavati,Kushavati (GA),GA,2026-07-01,2026-07-01
+GA|North Goa,North Goa,North Goa (GA),GA,2018-01-01,2026-07-01
+GA|South Goa,South Goa,South Goa (GA),GA,2018-01-01,2026-07-01
+GJ|Ahmedabad,Ahmedabad,Ahmedabad (GJ),GJ,2018-01-01,2026-07-01
+GJ|Amreli,Amreli,Amreli (GJ),GJ,2018-01-01,2026-07-01
+GJ|Anand,Anand,Anand (GJ),GJ,2018-01-01,2026-07-01
+GJ|Aravalli,Aravalli,Aravalli (GJ),GJ,2018-01-01,2026-07-01
+GJ|Banaskantha,Banaskantha,Banaskantha (GJ),GJ,2018-01-01,2026-07-01
+GJ|Bharuch,Bharuch,Bharuch (GJ),GJ,2018-01-01,2026-07-01
+GJ|Bhavnagar,Bhavnagar,Bhavnagar (GJ),GJ,2018-01-01,2026-07-01
+GJ|Botad,Botad,Botad (GJ),GJ,2018-01-01,2026-07-01
+GJ|Chhotaudepur,Chhotaudepur,Chhotaudepur (GJ),GJ,2018-01-01,2026-07-01
+GJ|Dahod,Dahod,Dahod (GJ),GJ,2018-01-01,2026-07-01
+GJ|Dangs,Dangs,Dangs (GJ),GJ,2018-01-01,2026-07-01
+GJ|Devbhumi Dwarka,Devbhumi Dwarka,Devbhumi Dwarka (GJ),GJ,2018-01-01,2026-07-01
+GJ|Gandhinagar,Gandhinagar,Gandhinagar (GJ),GJ,2018-01-01,2026-07-01
+GJ|Gir Somnath,Gir Somnath,Gir Somnath (GJ),GJ,2018-01-01,2026-07-01
+GJ|Jamnagar,Jamnagar,Jamnagar (GJ),GJ,2018-01-01,2026-07-01
+GJ|Junagadh,Junagadh,Junagadh (GJ),GJ,2018-01-01,2026-07-01
+GJ|Kachchh,Kachchh,Kachchh (GJ),GJ,2018-01-01,2026-07-01
+GJ|Kheda,Kheda,Kheda (GJ),GJ,2018-01-01,2026-07-01
+GJ|Mahesana,Mahesana,Mahesana (GJ),GJ,2018-01-01,2026-07-01
+GJ|Mahisagar,Mahisagar,Mahisagar (GJ),GJ,2018-01-01,2026-07-01
+GJ|Morbi,Morbi,Morbi (GJ),GJ,2018-01-01,2026-07-01
+GJ|Narmada,Narmada,Narmada (GJ),GJ,2018-01-01,2026-07-01
+GJ|Navsari,Navsari,Navsari (GJ),GJ,2018-01-01,2026-07-01
+GJ|Panchmahals,Panchmahals,Panchmahals (GJ),GJ,2018-01-01,2026-07-01
+GJ|Patan,Patan,Patan (GJ),GJ,2018-01-01,2026-07-01
+GJ|Porbandar,Porbandar,Porbandar (GJ),GJ,2018-01-01,2026-07-01
+GJ|Rajkot,Rajkot,Rajkot (GJ),GJ,2018-01-01,2026-07-01
+GJ|Sabarkantha,Sabarkantha,Sabarkantha (GJ),GJ,2018-01-01,2026-07-01
+GJ|Surat,Surat,Surat (GJ),GJ,2018-01-01,2026-07-01
+GJ|Surendranagar,Surendranagar,Surendranagar (GJ),GJ,2018-01-01,2026-07-01
+GJ|Tapi,Tapi,Tapi (GJ),GJ,2018-01-01,2026-07-01
+GJ|Vadodara,Vadodara,Vadodara (GJ),GJ,2018-01-01,2026-07-01
+GJ|Valsad,Valsad,Valsad (GJ),GJ,2018-01-01,2026-07-01
+GJ|Vav Tharad,Vav Tharad,Vav Tharad (GJ),GJ,2018-01-01,2026-07-01
+HP|Bilaspur,Bilaspur,Bilaspur (HP),HP,2018-01-01,2026-07-01
+HP|Chamba,Chamba,Chamba (HP),HP,2018-01-01,2026-07-01
+HP|Hamirpur,Hamirpur,Hamirpur (HP),HP,2018-01-01,2026-07-01
+HP|Kangra,Kangra,Kangra (HP),HP,2018-01-01,2026-07-01
+HP|Kinnaur,Kinnaur,Kinnaur (HP),HP,2018-01-01,2026-07-01
+HP|Kullu,Kullu,Kullu (HP),HP,2018-01-01,2026-07-01
+HP|Lahaul and Spiti,Lahaul and Spiti,Lahaul and Spiti (HP),HP,2018-01-01,2026-07-01
+HP|Mandi,Mandi,Mandi (HP),HP,2018-01-01,2026-07-01
+HP|Shimla,Shimla,Shimla (HP),HP,2018-01-01,2026-07-01
+HP|Sirmaur,Sirmaur,Sirmaur (HP),HP,2018-01-01,2026-07-01
+HP|Solan,Solan,Solan (HP),HP,2018-01-01,2026-07-01
+HP|Una,Una,Una (HP),HP,2018-01-01,2026-07-01
+HR|Ambala,Ambala,Ambala (HR),HR,2018-01-01,2026-07-01
+HR|Bhiwani,Bhiwani,Bhiwani (HR),HR,2018-01-01,2026-07-01
+HR|Charkhi Dadri,Charkhi Dadri,Charkhi Dadri (HR),HR,2018-01-01,2026-07-01
+HR|Faridabad,Faridabad,Faridabad (HR),HR,2018-01-01,2026-07-01
+HR|Fatehabad,Fatehabad,Fatehabad (HR),HR,2018-01-01,2026-07-01
+HR|Gurugram,Gurugram,Gurugram (HR),HR,2018-01-01,2026-07-01
+HR|Hansi,Hansi,Hansi (HR),HR,2026-07-01,2026-07-01
+HR|Hisar,Hisar,Hisar (HR),HR,2018-01-01,2026-07-01
+HR|Jhajjar,Jhajjar,Jhajjar (HR),HR,2018-01-01,2026-07-01
+HR|Jind,Jind,Jind (HR),HR,2018-01-01,2026-07-01
+HR|Kaithal,Kaithal,Kaithal (HR),HR,2018-01-01,2026-07-01
+HR|Karnal,Karnal,Karnal (HR),HR,2018-01-01,2026-07-01
+HR|Kurukshetra,Kurukshetra,Kurukshetra (HR),HR,2018-01-01,2026-07-01
+HR|Mahendragarh,Mahendragarh,Mahendragarh (HR),HR,2018-01-01,2026-07-01
+HR|Nuh,Nuh,Nuh (HR),HR,2018-01-01,2026-07-01
+HR|Palwal,Palwal,Palwal (HR),HR,2018-01-01,2026-07-01
+HR|Panchkula,Panchkula,Panchkula (HR),HR,2018-01-01,2026-07-01
+HR|Panipat,Panipat,Panipat (HR),HR,2018-01-01,2026-07-01
+HR|Rewari,Rewari,Rewari (HR),HR,2018-01-01,2026-07-01
+HR|Rohtak,Rohtak,Rohtak (HR),HR,2018-01-01,2026-07-01
+HR|Sirsa,Sirsa,Sirsa (HR),HR,2018-01-01,2026-07-01
+HR|Sonipat,Sonipat,Sonipat (HR),HR,2018-01-01,2026-07-01
+HR|Yamunanagar,Yamunanagar,Yamunanagar (HR),HR,2018-01-01,2026-07-01
+JH|Bokaro,Bokaro,Bokaro (JH),JH,2018-01-01,2026-07-01
+JH|Chatra,Chatra,Chatra (JH),JH,2018-01-01,2026-07-01
+JH|Deoghar,Deoghar,Deoghar (JH),JH,2018-01-01,2026-07-01
+JH|Dhanbad,Dhanbad,Dhanbad (JH),JH,2018-01-01,2026-07-01
+JH|Dumka,Dumka,Dumka (JH),JH,2018-01-01,2026-07-01
+JH|East Singhbhum,East Singhbhum,East Singhbhum (JH),JH,2018-01-01,2026-07-01
+JH|Garhwa,Garhwa,Garhwa (JH),JH,2018-01-01,2026-07-01
+JH|Giridih,Giridih,Giridih (JH),JH,2018-01-01,2026-07-01
+JH|Godda,Godda,Godda (JH),JH,2018-01-01,2026-07-01
+JH|Gumla,Gumla,Gumla (JH),JH,2018-01-01,2026-07-01
+JH|Hazaribag,Hazaribag,Hazaribag (JH),JH,2018-01-01,2026-07-01
+JH|Jamtara,Jamtara,Jamtara (JH),JH,2018-01-01,2026-07-01
+JH|Khunti,Khunti,Khunti (JH),JH,2018-01-01,2026-07-01
+JH|Koderma,Koderma,Koderma (JH),JH,2018-01-01,2026-07-01
+JH|Latehar,Latehar,Latehar (JH),JH,2018-01-01,2026-07-01
+JH|Lohardaga,Lohardaga,Lohardaga (JH),JH,2018-01-01,2026-07-01
+JH|Pakur,Pakur,Pakur (JH),JH,2018-01-01,2026-07-01
+JH|Palamu,Palamu,Palamu (JH),JH,2018-01-01,2026-07-01
+JH|Ramgarh,Ramgarh,Ramgarh (JH),JH,2018-01-01,2026-07-01
+JH|Ranchi,Ranchi,Ranchi (JH),JH,2018-01-01,2026-07-01
+JH|Sahibganj,Sahibganj,Sahibganj (JH),JH,2018-01-01,2026-07-01
+JH|Seraikela Kharsawan,Seraikela Kharsawan,Seraikela Kharsawan (JH),JH,2018-01-01,2026-07-01
+JH|Simdega,Simdega,Simdega (JH),JH,2018-01-01,2026-07-01
+JH|West Singhbhum,West Singhbhum,West Singhbhum (JH),JH,2018-01-01,2026-07-01
+JK|Anantnag,Anantnag,Anantnag (JK),JK,2018-01-01,2026-07-01
+JK|Bandipore,Bandipore,Bandipore (JK),JK,2018-01-01,2026-07-01
+JK|Baramulla,Baramulla,Baramulla (JK),JK,2018-01-01,2026-07-01
+JK|Budgam,Budgam,Budgam (JK),JK,2018-01-01,2026-07-01
+JK|Doda,Doda,Doda (JK),JK,2018-01-01,2026-07-01
+JK|Ganderbal,Ganderbal,Ganderbal (JK),JK,2018-01-01,2026-07-01
+JK|Jammu,Jammu,Jammu (JK),JK,2018-01-01,2026-07-01
+JK|Kathua,Kathua,Kathua (JK),JK,2018-01-01,2026-07-01
+JK|Kishtwar,Kishtwar,Kishtwar (JK),JK,2018-01-01,2026-07-01
+JK|Kulgam,Kulgam,Kulgam (JK),JK,2018-01-01,2026-07-01
+JK|Kupwara,Kupwara,Kupwara (JK),JK,2018-01-01,2026-07-01
+JK|Mirpur,Mirpur,Mirpur (JK),JK,2018-01-01,2026-07-01
+JK|Muzaffarabad,Muzaffarabad,Muzaffarabad (JK),JK,2018-01-01,2026-07-01
+JK|Poonch,Poonch,Poonch (JK),JK,2018-01-01,2026-07-01
+JK|Pulwama,Pulwama,Pulwama (JK),JK,2018-01-01,2026-07-01
+JK|Rajouri,Rajouri,Rajouri (JK),JK,2018-01-01,2026-07-01
+JK|Ramban,Ramban,Ramban (JK),JK,2018-01-01,2026-07-01
+JK|Reasi,Reasi,Reasi (JK),JK,2018-01-01,2026-07-01
+JK|Samba,Samba,Samba (JK),JK,2018-01-01,2026-07-01
+JK|Shopian,Shopian,Shopian (JK),JK,2018-01-01,2026-07-01
+JK|Srinagar,Srinagar,Srinagar (JK),JK,2018-01-01,2026-07-01
+JK|Udhampur,Udhampur,Udhampur (JK),JK,2018-01-01,2026-07-01
+KA|Bagalkote,Bagalkote,Bagalkote (KA),KA,2018-01-01,2026-07-01
+KA|Ballari,Ballari,Ballari (KA),KA,2018-01-01,2026-07-01
+KA|Belagavi,Belagavi,Belagavi (KA),KA,2018-01-01,2026-07-01
+KA|Bengaluru Rural,Bengaluru Rural,Bengaluru Rural (KA),KA,2018-01-01,2026-07-01
+KA|Bengaluru South,Bengaluru South,Bengaluru South (KA),KA,2018-01-01,2026-07-01
+KA|Bengaluru Urban,Bengaluru Urban,Bengaluru Urban (KA),KA,2018-01-01,2026-07-01
+KA|Bidar,Bidar,Bidar (KA),KA,2018-01-01,2026-07-01
+KA|Chamarajanagar,Chamarajanagar,Chamarajanagar (KA),KA,2018-01-01,2026-07-01
+KA|Chikkaballapur,Chikkaballapur,Chikkaballapur (KA),KA,2018-01-01,2026-07-01
+KA|Chikkamagaluru,Chikkamagaluru,Chikkamagaluru (KA),KA,2018-01-01,2026-07-01
+KA|Chitradurga,Chitradurga,Chitradurga (KA),KA,2018-01-01,2026-07-01
+KA|Dakshina Kannada,Dakshina Kannada,Dakshina Kannada (KA),KA,2018-01-01,2026-07-01
+KA|Davanagere,Davanagere,Davanagere (KA),KA,2018-01-01,2026-07-01
+KA|Dharwad,Dharwad,Dharwad (KA),KA,2018-01-01,2026-07-01
+KA|Gadag,Gadag,Gadag (KA),KA,2018-01-01,2026-07-01
+KA|Hassan,Hassan,Hassan (KA),KA,2018-01-01,2026-07-01
+KA|Haveri,Haveri,Haveri (KA),KA,2018-01-01,2026-07-01
+KA|Kalaburagi,Kalaburagi,Kalaburagi (KA),KA,2018-01-01,2026-07-01
+KA|Kodagu,Kodagu,Kodagu (KA),KA,2018-01-01,2026-07-01
+KA|Kolar,Kolar,Kolar (KA),KA,2018-01-01,2026-07-01
+KA|Koppal,Koppal,Koppal (KA),KA,2018-01-01,2026-07-01
+KA|Mandya,Mandya,Mandya (KA),KA,2018-01-01,2026-07-01
+KA|Mysuru,Mysuru,Mysuru (KA),KA,2018-01-01,2026-07-01
+KA|Raichur,Raichur,Raichur (KA),KA,2018-01-01,2026-07-01
+KA|Shivamogga,Shivamogga,Shivamogga (KA),KA,2018-01-01,2026-07-01
+KA|Tumakuru,Tumakuru,Tumakuru (KA),KA,2018-01-01,2026-07-01
+KA|Udupi,Udupi,Udupi (KA),KA,2018-01-01,2026-07-01
+KA|Uttara Kannada,Uttara Kannada,Uttara Kannada (KA),KA,2018-01-01,2026-07-01
+KA|Vijayanagara,Vijayanagara,Vijayanagara (KA),KA,2018-01-01,2026-07-01
+KA|Vijayapura,Vijayapura,Vijayapura (KA),KA,2018-01-01,2026-07-01
+KA|Yadgiri,Yadgiri,Yadgiri (KA),KA,2018-01-01,2026-07-01
+KL|Alappuzha,Alappuzha,Alappuzha (KL),KL,2018-01-01,2026-07-01
+KL|Ernakulam,Ernakulam,Ernakulam (KL),KL,2018-01-01,2026-07-01
+KL|Idukki,Idukki,Idukki (KL),KL,2018-01-01,2026-07-01
+KL|Kannur,Kannur,Kannur (KL),KL,2018-01-01,2026-07-01
+KL|Kasargod,Kasargod,Kasargod (KL),KL,2018-01-01,2026-07-01
+KL|Kollam,Kollam,Kollam (KL),KL,2018-01-01,2026-07-01
+KL|Kottayam,Kottayam,Kottayam (KL),KL,2018-01-01,2026-07-01
+KL|Kozhikode,Kozhikode,Kozhikode (KL),KL,2018-01-01,2026-07-01
+KL|Malappuram,Malappuram,Malappuram (KL),KL,2018-01-01,2026-07-01
+KL|Palakkad,Palakkad,Palakkad (KL),KL,2018-01-01,2026-07-01
+KL|Pathanamthitta,Pathanamthitta,Pathanamthitta (KL),KL,2018-01-01,2026-07-01
+KL|Thiruvananthapuram,Thiruvananthapuram,Thiruvananthapuram (KL),KL,2018-01-01,2026-07-01
+KL|Thrissur,Thrissur,Thrissur (KL),KL,2018-01-01,2026-07-01
+KL|Wayanad,Wayanad,Wayanad (KL),KL,2018-01-01,2026-07-01
+LA|Kargil,Kargil,Kargil (LA),LA,2018-01-01,2026-07-01
+LA|Leh Ladakh,Leh Ladakh,Leh Ladakh (LA),LA,2018-01-01,2026-07-01
+LD|Lakshadweep,Lakshadweep,Lakshadweep (LD),LD,2018-01-01,2026-07-01
+MH|Ahilyanagar,Ahilyanagar,Ahilyanagar (MH),MH,2018-01-01,2026-07-01
+MH|Akola,Akola,Akola (MH),MH,2018-01-01,2026-07-01
+MH|Amravati,Amravati,Amravati (MH),MH,2018-01-01,2026-07-01
+MH|Beed,Beed,Beed (MH),MH,2018-01-01,2026-07-01
+MH|Bhandara,Bhandara,Bhandara (MH),MH,2018-01-01,2026-07-01
+MH|Buldhana,Buldhana,Buldhana (MH),MH,2018-01-01,2026-07-01
+MH|Chandrapur,Chandrapur,Chandrapur (MH),MH,2018-01-01,2026-07-01
+MH|Chhatrapati Sambhaji Nagar,Chhatrapati Sambhaji Nagar,Chhatrapati Sambhaji Nagar (MH),MH,2018-01-01,2026-07-01
+MH|Dharashiv,Dharashiv,Dharashiv (MH),MH,2018-01-01,2026-07-01
+MH|Dhule,Dhule,Dhule (MH),MH,2018-01-01,2026-07-01
+MH|Gadchiroli,Gadchiroli,Gadchiroli (MH),MH,2018-01-01,2026-07-01
+MH|Gondia,Gondia,Gondia (MH),MH,2018-01-01,2026-07-01
+MH|Hingoli,Hingoli,Hingoli (MH),MH,2018-01-01,2026-07-01
+MH|Jalgaon,Jalgaon,Jalgaon (MH),MH,2018-01-01,2026-07-01
+MH|Jalna,Jalna,Jalna (MH),MH,2018-01-01,2026-07-01
+MH|Kolhapur,Kolhapur,Kolhapur (MH),MH,2018-01-01,2026-07-01
+MH|Latur,Latur,Latur (MH),MH,2018-01-01,2026-07-01
+MH|Mumbai,Mumbai,Mumbai (MH),MH,2018-01-01,2026-07-01
+MH|Mumbai Suburban,Mumbai Suburban,Mumbai Suburban (MH),MH,2018-01-01,2026-07-01
+MH|Nagpur,Nagpur,Nagpur (MH),MH,2018-01-01,2026-07-01
+MH|Nanded,Nanded,Nanded (MH),MH,2018-01-01,2026-07-01
+MH|Nandurbar,Nandurbar,Nandurbar (MH),MH,2018-01-01,2026-07-01
+MH|Nashik,Nashik,Nashik (MH),MH,2018-01-01,2026-07-01
+MH|Palghar,Palghar,Palghar (MH),MH,2018-01-01,2026-07-01
+MH|Parbhani,Parbhani,Parbhani (MH),MH,2018-01-01,2026-07-01
+MH|Pune,Pune,Pune (MH),MH,2018-01-01,2026-07-01
+MH|Raigad,Raigad,Raigad (MH),MH,2018-01-01,2026-07-01
+MH|Ratnagiri,Ratnagiri,Ratnagiri (MH),MH,2018-01-01,2026-07-01
+MH|Sangli,Sangli,Sangli (MH),MH,2018-01-01,2026-07-01
+MH|Satara,Satara,Satara (MH),MH,2018-01-01,2026-07-01
+MH|Sindhudurg,Sindhudurg,Sindhudurg (MH),MH,2018-01-01,2026-07-01
+MH|Solapur,Solapur,Solapur (MH),MH,2018-01-01,2026-07-01
+MH|Thane,Thane,Thane (MH),MH,2018-01-01,2026-07-01
+MH|Wardha,Wardha,Wardha (MH),MH,2018-01-01,2026-07-01
+MH|Washim,Washim,Washim (MH),MH,2018-01-01,2026-07-01
+MH|Yavatmal,Yavatmal,Yavatmal (MH),MH,2018-01-01,2026-07-01
+ML|East Garo Hills,East Garo Hills,East Garo Hills (ML),ML,2018-01-01,2026-07-01
+ML|East Jaintia Hills,East Jaintia Hills,East Jaintia Hills (ML),ML,2018-01-01,2026-07-01
+ML|East Khasi Hills,East Khasi Hills,East Khasi Hills (ML),ML,2018-01-01,2026-07-01
+ML|Eastern West Khasi Hills,Eastern West Khasi Hills,Eastern West Khasi Hills (ML),ML,2018-01-01,2026-07-01
+ML|North Garo Hills,North Garo Hills,North Garo Hills (ML),ML,2018-01-01,2026-07-01
+ML|Ri Bhoi,Ri Bhoi,Ri Bhoi (ML),ML,2018-01-01,2026-07-01
+ML|South Garo Hills,South Garo Hills,South Garo Hills (ML),ML,2018-01-01,2026-07-01
+ML|South West Garo Hills,South West Garo Hills,South West Garo Hills (ML),ML,2018-01-01,2026-07-01
+ML|South West Khasi Hills,South West Khasi Hills,South West Khasi Hills (ML),ML,2018-01-01,2026-07-01
+ML|West Garo Hills,West Garo Hills,West Garo Hills (ML),ML,2018-01-01,2026-07-01
+ML|West Jaintia Hills,West Jaintia Hills,West Jaintia Hills (ML),ML,2018-01-01,2026-07-01
+ML|West Khasi Hills,West Khasi Hills,West Khasi Hills (ML),ML,2018-01-01,2026-07-01
+MN|Bishnupur,Bishnupur,Bishnupur (MN),MN,2018-01-01,2026-07-01
+MN|Chandel,Chandel,Chandel (MN),MN,2018-01-01,2026-07-01
+MN|Churachandpur,Churachandpur,Churachandpur (MN),MN,2018-01-01,2026-07-01
+MN|Imphal East,Imphal East,Imphal East (MN),MN,2018-01-01,2026-07-01
+MN|Imphal West,Imphal West,Imphal West (MN),MN,2018-01-01,2026-07-01
+MN|Jiribam,Jiribam,Jiribam (MN),MN,2018-01-01,2026-07-01
+MN|Kakching,Kakching,Kakching (MN),MN,2018-01-01,2026-07-01
+MN|Kamjong,Kamjong,Kamjong (MN),MN,2018-01-01,2026-07-01
+MN|Kangpokpi,Kangpokpi,Kangpokpi (MN),MN,2018-01-01,2026-07-01
+MN|Noney,Noney,Noney (MN),MN,2018-01-01,2026-07-01
+MN|Pherzawl,Pherzawl,Pherzawl (MN),MN,2018-01-01,2026-07-01
+MN|Senapati,Senapati,Senapati (MN),MN,2018-01-01,2026-07-01
+MN|Tamenglong,Tamenglong,Tamenglong (MN),MN,2018-01-01,2026-07-01
+MN|Tengnoupal,Tengnoupal,Tengnoupal (MN),MN,2018-01-01,2026-07-01
+MN|Thoubal,Thoubal,Thoubal (MN),MN,2018-01-01,2026-07-01
+MN|Ukhrul,Ukhrul,Ukhrul (MN),MN,2018-01-01,2026-07-01
+MP|Agar Malwa,Agar Malwa,Agar Malwa (MP),MP,2018-01-01,2026-07-01
+MP|Alirajpur,Alirajpur,Alirajpur (MP),MP,2018-01-01,2026-07-01
+MP|Anuppur,Anuppur,Anuppur (MP),MP,2018-01-01,2026-07-01
+MP|Ashoknagar,Ashoknagar,Ashoknagar (MP),MP,2018-01-01,2026-07-01
+MP|Balaghat,Balaghat,Balaghat (MP),MP,2018-01-01,2026-07-01
+MP|Barwani,Barwani,Barwani (MP),MP,2018-01-01,2026-07-01
+MP|Betul,Betul,Betul (MP),MP,2018-01-01,2026-07-01
+MP|Bhind,Bhind,Bhind (MP),MP,2018-01-01,2026-07-01
+MP|Bhopal,Bhopal,Bhopal (MP),MP,2018-01-01,2026-07-01
+MP|Burhanpur,Burhanpur,Burhanpur (MP),MP,2018-01-01,2026-07-01
+MP|Chhatarpur,Chhatarpur,Chhatarpur (MP),MP,2018-01-01,2026-07-01
+MP|Chhindwara,Chhindwara,Chhindwara (MP),MP,2018-01-01,2026-07-01
+MP|Damoh,Damoh,Damoh (MP),MP,2018-01-01,2026-07-01
+MP|Datia,Datia,Datia (MP),MP,2018-01-01,2026-07-01
+MP|Dewas,Dewas,Dewas (MP),MP,2018-01-01,2026-07-01
+MP|Dhar,Dhar,Dhar (MP),MP,2018-01-01,2026-07-01
+MP|Dindori,Dindori,Dindori (MP),MP,2018-01-01,2026-07-01
+MP|Guna,Guna,Guna (MP),MP,2018-01-01,2026-07-01
+MP|Gwalior,Gwalior,Gwalior (MP),MP,2018-01-01,2026-07-01
+MP|Harda,Harda,Harda (MP),MP,2018-01-01,2026-07-01
+MP|Indore,Indore,Indore (MP),MP,2018-01-01,2026-07-01
+MP|Jabalpur,Jabalpur,Jabalpur (MP),MP,2018-01-01,2026-07-01
+MP|Jhabua,Jhabua,Jhabua (MP),MP,2018-01-01,2026-07-01
+MP|Katni,Katni,Katni (MP),MP,2018-01-01,2026-07-01
+MP|Khandwa,Khandwa,Khandwa (MP),MP,2018-01-01,2026-07-01
+MP|Khargone,Khargone,Khargone (MP),MP,2018-01-01,2026-07-01
+MP|Maihar,Maihar,Maihar (MP),MP,2018-01-01,2026-07-01
+MP|Mandla,Mandla,Mandla (MP),MP,2018-01-01,2026-07-01
+MP|Mandsaur,Mandsaur,Mandsaur (MP),MP,2018-01-01,2026-07-01
+MP|Mauganj,Mauganj,Mauganj (MP),MP,2018-01-01,2026-07-01
+MP|Morena,Morena,Morena (MP),MP,2018-01-01,2026-07-01
+MP|Narmadapuram,Narmadapuram,Narmadapuram (MP),MP,2018-01-01,2026-07-01
+MP|Narsinghpur,Narsinghpur,Narsinghpur (MP),MP,2018-01-01,2026-07-01
+MP|Neemuch,Neemuch,Neemuch (MP),MP,2018-01-01,2026-07-01
+MP|Niwari,Niwari,Niwari (MP),MP,2018-01-01,2026-07-01
+MP|Pandhurna,Pandhurna,Pandhurna (MP),MP,2018-01-01,2026-07-01
+MP|Panna,Panna,Panna (MP),MP,2018-01-01,2026-07-01
+MP|Raisen,Raisen,Raisen (MP),MP,2018-01-01,2026-07-01
+MP|Rajgarh,Rajgarh,Rajgarh (MP),MP,2018-01-01,2026-07-01
+MP|Ratlam,Ratlam,Ratlam (MP),MP,2018-01-01,2026-07-01
+MP|Rewa,Rewa,Rewa (MP),MP,2018-01-01,2026-07-01
+MP|Sagar,Sagar,Sagar (MP),MP,2018-01-01,2026-07-01
+MP|Satna,Satna,Satna (MP),MP,2018-01-01,2026-07-01
+MP|Sehore,Sehore,Sehore (MP),MP,2018-01-01,2026-07-01
+MP|Seoni,Seoni,Seoni (MP),MP,2018-01-01,2026-07-01
+MP|Shahdol,Shahdol,Shahdol (MP),MP,2018-01-01,2026-07-01
+MP|Shajapur,Shajapur,Shajapur (MP),MP,2018-01-01,2026-07-01
+MP|Sheopur,Sheopur,Sheopur (MP),MP,2018-01-01,2026-07-01
+MP|Shivpuri,Shivpuri,Shivpuri (MP),MP,2018-01-01,2026-07-01
+MP|Sidhi,Sidhi,Sidhi (MP),MP,2018-01-01,2026-07-01
+MP|Singrauli,Singrauli,Singrauli (MP),MP,2018-01-01,2026-07-01
+MP|Tikamgarh,Tikamgarh,Tikamgarh (MP),MP,2018-01-01,2026-07-01
+MP|Ujjain,Ujjain,Ujjain (MP),MP,2018-01-01,2026-07-01
+MP|Umaria,Umaria,Umaria (MP),MP,2018-01-01,2026-07-01
+MP|Vidisha,Vidisha,Vidisha (MP),MP,2018-01-01,2026-07-01
+MZ|Aizawl,Aizawl,Aizawl (MZ),MZ,2018-01-01,2026-07-01
+MZ|Champhai,Champhai,Champhai (MZ),MZ,2018-01-01,2026-07-01
+MZ|Hnahthial,Hnahthial,Hnahthial (MZ),MZ,2018-01-01,2026-07-01
+MZ|Khawzawl,Khawzawl,Khawzawl (MZ),MZ,2018-01-01,2026-07-01
+MZ|Kolasib,Kolasib,Kolasib (MZ),MZ,2018-01-01,2026-07-01
+MZ|Lawngtlai,Lawngtlai,Lawngtlai (MZ),MZ,2018-01-01,2026-07-01
+MZ|Lunglei,Lunglei,Lunglei (MZ),MZ,2018-01-01,2026-07-01
+MZ|Mamit,Mamit,Mamit (MZ),MZ,2018-01-01,2026-07-01
+MZ|Saitual,Saitual,Saitual (MZ),MZ,2018-01-01,2026-07-01
+MZ|Serchhip,Serchhip,Serchhip (MZ),MZ,2018-01-01,2026-07-01
+MZ|Siaha,Siaha,Siaha (MZ),MZ,2018-01-01,2026-07-01
+NL|Chumoukedima,Chumoukedima,Chumoukedima (NL),NL,2018-01-01,2026-07-01
+NL|Dimapur,Dimapur,Dimapur (NL),NL,2018-01-01,2026-07-01
+NL|Kiphire,Kiphire,Kiphire (NL),NL,2018-01-01,2026-07-01
+NL|Kohima,Kohima,Kohima (NL),NL,2018-01-01,2026-07-01
+NL|Longleng,Longleng,Longleng (NL),NL,2018-01-01,2026-07-01
+NL|Meluri,Meluri,Meluri (NL),NL,2018-01-01,2026-07-01
+NL|Mokokchung,Mokokchung,Mokokchung (NL),NL,2018-01-01,2026-07-01
+NL|Mon,Mon,Mon (NL),NL,2018-01-01,2026-07-01
+NL|Niuland,Niuland,Niuland (NL),NL,2018-01-01,2026-07-01
+NL|Noklak,Noklak,Noklak (NL),NL,2018-01-01,2026-07-01
+NL|Peren,Peren,Peren (NL),NL,2018-01-01,2026-07-01
+NL|Phek,Phek,Phek (NL),NL,2018-01-01,2026-07-01
+NL|Shamator,Shamator,Shamator (NL),NL,2018-01-01,2026-07-01
+NL|Tseminyu,Tseminyu,Tseminyu (NL),NL,2018-01-01,2026-07-01
+NL|Tuensang,Tuensang,Tuensang (NL),NL,2018-01-01,2026-07-01
+NL|Wokha,Wokha,Wokha (NL),NL,2018-01-01,2026-07-01
+NL|Zunheboto,Zunheboto,Zunheboto (NL),NL,2018-01-01,2026-07-01
+OD|Angul,Angul,Angul (OD),OD,2018-01-01,2026-07-01
+OD|Balangir,Balangir,Balangir (OD),OD,2018-01-01,2026-07-01
+OD|Balasore,Balasore,Balasore (OD),OD,2018-01-01,2026-07-01
+OD|Bargarh,Bargarh,Bargarh (OD),OD,2018-01-01,2026-07-01
+OD|Bhadrak,Bhadrak,Bhadrak (OD),OD,2018-01-01,2026-07-01
+OD|Boudh,Boudh,Boudh (OD),OD,2018-01-01,2026-07-01
+OD|Cuttack,Cuttack,Cuttack (OD),OD,2018-01-01,2026-07-01
+OD|Deogarh,Deogarh,Deogarh (OD),OD,2018-01-01,2026-07-01
+OD|Dhenkanal,Dhenkanal,Dhenkanal (OD),OD,2018-01-01,2026-07-01
+OD|Gajapati,Gajapati,Gajapati (OD),OD,2018-01-01,2026-07-01
+OD|Ganjam,Ganjam,Ganjam (OD),OD,2018-01-01,2026-07-01
+OD|Jagatsinghpur,Jagatsinghpur,Jagatsinghpur (OD),OD,2018-01-01,2026-07-01
+OD|Jajpur,Jajpur,Jajpur (OD),OD,2018-01-01,2026-07-01
+OD|Jharsuguda,Jharsuguda,Jharsuguda (OD),OD,2018-01-01,2026-07-01
+OD|Kalahandi,Kalahandi,Kalahandi (OD),OD,2018-01-01,2026-07-01
+OD|Kandhamal,Kandhamal,Kandhamal (OD),OD,2018-01-01,2026-07-01
+OD|Kendrapara,Kendrapara,Kendrapara (OD),OD,2018-01-01,2026-07-01
+OD|Kendujhar,Kendujhar,Kendujhar (OD),OD,2018-01-01,2026-07-01
+OD|Khordha,Khordha,Khordha (OD),OD,2018-01-01,2026-07-01
+OD|Koraput,Koraput,Koraput (OD),OD,2018-01-01,2026-07-01
+OD|Malkangiri,Malkangiri,Malkangiri (OD),OD,2018-01-01,2026-07-01
+OD|Mayurbhanj,Mayurbhanj,Mayurbhanj (OD),OD,2018-01-01,2026-07-01
+OD|Nabarangpur,Nabarangpur,Nabarangpur (OD),OD,2018-01-01,2026-07-01
+OD|Nayagarh,Nayagarh,Nayagarh (OD),OD,2018-01-01,2026-07-01
+OD|Nuapada,Nuapada,Nuapada (OD),OD,2018-01-01,2026-07-01
+OD|Puri,Puri,Puri (OD),OD,2018-01-01,2026-07-01
+OD|Rayagada,Rayagada,Rayagada (OD),OD,2018-01-01,2026-07-01
+OD|Sambalpur,Sambalpur,Sambalpur (OD),OD,2018-01-01,2026-07-01
+OD|Subarnapur,Subarnapur,Subarnapur (OD),OD,2018-01-01,2026-07-01
+OD|Sundargarh,Sundargarh,Sundargarh (OD),OD,2018-01-01,2026-07-01
+PB|Amritsar,Amritsar,Amritsar (PB),PB,2018-01-01,2026-07-01
+PB|Barnala,Barnala,Barnala (PB),PB,2018-01-01,2026-07-01
+PB|Bathinda,Bathinda,Bathinda (PB),PB,2018-01-01,2026-07-01
+PB|Faridkot,Faridkot,Faridkot (PB),PB,2018-01-01,2026-07-01
+PB|Fatehgarh Sahib,Fatehgarh Sahib,Fatehgarh Sahib (PB),PB,2018-01-01,2026-07-01
+PB|Fazilka,Fazilka,Fazilka (PB),PB,2018-01-01,2026-07-01
+PB|Ferozepur,Ferozepur,Ferozepur (PB),PB,2018-01-01,2026-07-01
+PB|Gurdaspur,Gurdaspur,Gurdaspur (PB),PB,2018-01-01,2026-07-01
+PB|Hoshiarpur,Hoshiarpur,Hoshiarpur (PB),PB,2018-01-01,2026-07-01
+PB|Jalandhar,Jalandhar,Jalandhar (PB),PB,2018-01-01,2026-07-01
+PB|Kapurthala,Kapurthala,Kapurthala (PB),PB,2018-01-01,2026-07-01
+PB|Ludhiana,Ludhiana,Ludhiana (PB),PB,2018-01-01,2026-07-01
+PB|Malerkotla,Malerkotla,Malerkotla (PB),PB,2018-01-01,2026-07-01
+PB|Mansa,Mansa,Mansa (PB),PB,2018-01-01,2026-07-01
+PB|Moga,Moga,Moga (PB),PB,2018-01-01,2026-07-01
+PB|Pathankot,Pathankot,Pathankot (PB),PB,2018-01-01,2026-07-01
+PB|Patiala,Patiala,Patiala (PB),PB,2018-01-01,2026-07-01
+PB|Rupnagar,Rupnagar,Rupnagar (PB),PB,2018-01-01,2026-07-01
+PB|SAS Nagar,SAS Nagar,SAS Nagar (PB),PB,2018-01-01,2026-07-01
+PB|Sangrur,Sangrur,Sangrur (PB),PB,2018-01-01,2026-07-01
+PB|Shaheed Bhagat Singh Nagar,Shaheed Bhagat Singh Nagar,Shaheed Bhagat Singh Nagar (PB),PB,2018-01-01,2026-07-01
+PB|Sri Muktsar Sahib,Sri Muktsar Sahib,Sri Muktsar Sahib (PB),PB,2018-01-01,2026-07-01
+PB|Tarn Taran,Tarn Taran,Tarn Taran (PB),PB,2018-01-01,2026-07-01
+PY|Karaikal,Karaikal,Karaikal (PY),PY,2018-01-01,2026-07-01
+PY|Mahe,Mahe,Mahe (PY),PY,2018-01-01,2026-07-01
+PY|Puducherry,Puducherry,Puducherry (PY),PY,2018-01-01,2026-07-01
+PY|Yanam,Yanam,Yanam (PY),PY,2018-01-01,2026-07-01
+RJ|Ajmer,Ajmer,Ajmer (RJ),RJ,2018-01-01,2026-07-01
+RJ|Alwar,Alwar,Alwar (RJ),RJ,2018-01-01,2026-07-01
+RJ|Balotra,Balotra,Balotra (RJ),RJ,2018-01-01,2026-07-01
+RJ|Banswara,Banswara,Banswara (RJ),RJ,2018-01-01,2026-07-01
+RJ|Baran,Baran,Baran (RJ),RJ,2018-01-01,2026-07-01
+RJ|Barmer,Barmer,Barmer (RJ),RJ,2018-01-01,2026-07-01
+RJ|Beawar,Beawar,Beawar (RJ),RJ,2018-01-01,2026-07-01
+RJ|Bharatpur,Bharatpur,Bharatpur (RJ),RJ,2018-01-01,2026-07-01
+RJ|Bhilwara,Bhilwara,Bhilwara (RJ),RJ,2018-01-01,2026-07-01
+RJ|Bikaner,Bikaner,Bikaner (RJ),RJ,2018-01-01,2026-07-01
+RJ|Bundi,Bundi,Bundi (RJ),RJ,2018-01-01,2026-07-01
+RJ|Chittorgarh,Chittorgarh,Chittorgarh (RJ),RJ,2018-01-01,2026-07-01
+RJ|Churu,Churu,Churu (RJ),RJ,2018-01-01,2026-07-01
+RJ|Dausa,Dausa,Dausa (RJ),RJ,2018-01-01,2026-07-01
+RJ|Deedwana Kuchaman,Deedwana Kuchaman,Deedwana Kuchaman (RJ),RJ,2018-01-01,2026-07-01
+RJ|Deeg,Deeg,Deeg (RJ),RJ,2018-01-01,2026-07-01
+RJ|Dholpur,Dholpur,Dholpur (RJ),RJ,2018-01-01,2026-07-01
+RJ|Dungarpur,Dungarpur,Dungarpur (RJ),RJ,2018-01-01,2026-07-01
+RJ|Hanumangarh,Hanumangarh,Hanumangarh (RJ),RJ,2018-01-01,2026-07-01
+RJ|Jaipur,Jaipur,Jaipur (RJ),RJ,2018-01-01,2026-07-01
+RJ|Jaisalmer,Jaisalmer,Jaisalmer (RJ),RJ,2018-01-01,2026-07-01
+RJ|Jalore,Jalore,Jalore (RJ),RJ,2018-01-01,2026-07-01
+RJ|Jhalawar,Jhalawar,Jhalawar (RJ),RJ,2018-01-01,2026-07-01
+RJ|Jhunjhunu,Jhunjhunu,Jhunjhunu (RJ),RJ,2018-01-01,2026-07-01
+RJ|Jodhpur,Jodhpur,Jodhpur (RJ),RJ,2018-01-01,2026-07-01
+RJ|Karauli,Karauli,Karauli (RJ),RJ,2018-01-01,2026-07-01
+RJ|Khairthal Tijara,Khairthal Tijara,Khairthal Tijara (RJ),RJ,2018-01-01,2026-07-01
+RJ|Kota,Kota,Kota (RJ),RJ,2018-01-01,2026-07-01
+RJ|Kotputli Behror,Kotputli Behror,Kotputli Behror (RJ),RJ,2018-01-01,2026-07-01
+RJ|Nagaur,Nagaur,Nagaur (RJ),RJ,2018-01-01,2026-07-01
+RJ|Pali,Pali,Pali (RJ),RJ,2018-01-01,2026-07-01
+RJ|Phalodi,Phalodi,Phalodi (RJ),RJ,2018-01-01,2026-07-01
+RJ|Pratapgarh,Pratapgarh,Pratapgarh (RJ),RJ,2018-01-01,2026-07-01
+RJ|Rajsamand,Rajsamand,Rajsamand (RJ),RJ,2018-01-01,2026-07-01
+RJ|Salumber,Salumber,Salumber (RJ),RJ,2018-01-01,2026-07-01
+RJ|Sawai Madhopur,Sawai Madhopur,Sawai Madhopur (RJ),RJ,2018-01-01,2026-07-01
+RJ|Sikar,Sikar,Sikar (RJ),RJ,2018-01-01,2026-07-01
+RJ|Sirohi,Sirohi,Sirohi (RJ),RJ,2018-01-01,2026-07-01
+RJ|Sri Ganganagar,Sri Ganganagar,Sri Ganganagar (RJ),RJ,2018-01-01,2026-07-01
+RJ|Tonk,Tonk,Tonk (RJ),RJ,2018-01-01,2026-07-01
+RJ|Udaipur,Udaipur,Udaipur (RJ),RJ,2018-01-01,2026-07-01
+SK|Gangtok,Gangtok,Gangtok (SK),SK,2018-01-01,2026-07-01
+SK|Gyalshing,Gyalshing,Gyalshing (SK),SK,2018-01-01,2026-07-01
+SK|Mangan,Mangan,Mangan (SK),SK,2018-01-01,2026-07-01
+SK|Namchi,Namchi,Namchi (SK),SK,2018-01-01,2026-07-01
+SK|Pakyong,Pakyong,Pakyong (SK),SK,2018-01-01,2026-07-01
+SK|Soreng,Soreng,Soreng (SK),SK,2018-01-01,2026-07-01
+TN|Ariyalur,Ariyalur,Ariyalur (TN),TN,2018-01-01,2026-07-01
+TN|Chengalpattu,Chengalpattu,Chengalpattu (TN),TN,2018-01-01,2026-07-01
+TN|Chennai,Chennai,Chennai (TN),TN,2018-01-01,2026-07-01
+TN|Coimbatore,Coimbatore,Coimbatore (TN),TN,2018-01-01,2026-07-01
+TN|Cuddalore,Cuddalore,Cuddalore (TN),TN,2018-01-01,2026-07-01
+TN|Dharmapuri,Dharmapuri,Dharmapuri (TN),TN,2018-01-01,2026-07-01
+TN|Dindigul,Dindigul,Dindigul (TN),TN,2018-01-01,2026-07-01
+TN|Erode,Erode,Erode (TN),TN,2018-01-01,2026-07-01
+TN|Kallakurichi,Kallakurichi,Kallakurichi (TN),TN,2018-01-01,2026-07-01
+TN|Kancheepuram,Kancheepuram,Kancheepuram (TN),TN,2018-01-01,2026-07-01
+TN|Kanniyakumari,Kanniyakumari,Kanniyakumari (TN),TN,2018-01-01,2026-07-01
+TN|Karur,Karur,Karur (TN),TN,2018-01-01,2026-07-01
+TN|Krishnagiri,Krishnagiri,Krishnagiri (TN),TN,2018-01-01,2026-07-01
+TN|Madurai,Madurai,Madurai (TN),TN,2018-01-01,2026-07-01
+TN|Mayiladuthurai,Mayiladuthurai,Mayiladuthurai (TN),TN,2018-01-01,2026-07-01
+TN|Nagapattinam,Nagapattinam,Nagapattinam (TN),TN,2018-01-01,2026-07-01
+TN|Namakkal,Namakkal,Namakkal (TN),TN,2018-01-01,2026-07-01
+TN|Perambalur,Perambalur,Perambalur (TN),TN,2018-01-01,2026-07-01
+TN|Pudukkottai,Pudukkottai,Pudukkottai (TN),TN,2018-01-01,2026-07-01
+TN|Ramanathapuram,Ramanathapuram,Ramanathapuram (TN),TN,2018-01-01,2026-07-01
+TN|Ranipet,Ranipet,Ranipet (TN),TN,2018-01-01,2026-07-01
+TN|Salem,Salem,Salem (TN),TN,2018-01-01,2026-07-01
+TN|Sivaganga,Sivaganga,Sivaganga (TN),TN,2018-01-01,2026-07-01
+TN|Tenkasi,Tenkasi,Tenkasi (TN),TN,2018-01-01,2026-07-01
+TN|Thanjavur,Thanjavur,Thanjavur (TN),TN,2018-01-01,2026-07-01
+TN|The Nilgiris,The Nilgiris,The Nilgiris (TN),TN,2018-01-01,2026-07-01
+TN|Theni,Theni,Theni (TN),TN,2018-01-01,2026-07-01
+TN|Thoothukudi,Thoothukudi,Thoothukudi (TN),TN,2018-01-01,2026-07-01
+TN|Tiruchirappalli,Tiruchirappalli,Tiruchirappalli (TN),TN,2018-01-01,2026-07-01
+TN|Tirunelveli,Tirunelveli,Tirunelveli (TN),TN,2018-01-01,2026-07-01
+TN|Tirupathur,Tirupathur,Tirupathur (TN),TN,2018-01-01,2026-07-01
+TN|Tiruppur,Tiruppur,Tiruppur (TN),TN,2018-01-01,2026-07-01
+TN|Tiruvallur,Tiruvallur,Tiruvallur (TN),TN,2018-01-01,2026-07-01
+TN|Tiruvannamalai,Tiruvannamalai,Tiruvannamalai (TN),TN,2018-01-01,2026-07-01
+TN|Tiruvarur,Tiruvarur,Tiruvarur (TN),TN,2018-01-01,2026-07-01
+TN|Vellore,Vellore,Vellore (TN),TN,2018-01-01,2026-07-01
+TN|Viluppuram,Viluppuram,Viluppuram (TN),TN,2018-01-01,2026-07-01
+TN|Virudhunagar,Virudhunagar,Virudhunagar (TN),TN,2018-01-01,2026-07-01
+TR|Dhalai,Dhalai,Dhalai (TR),TR,2018-01-01,2026-07-01
+TR|Gomati,Gomati,Gomati (TR),TR,2018-01-01,2026-07-01
+TR|Khowai,Khowai,Khowai (TR),TR,2018-01-01,2026-07-01
+TR|North Tripura,North Tripura,North Tripura (TR),TR,2018-01-01,2026-07-01
+TR|Sepahijala,Sepahijala,Sepahijala (TR),TR,2018-01-01,2026-07-01
+TR|South Tripura,South Tripura,South Tripura (TR),TR,2018-01-01,2026-07-01
+TR|Unakoti,Unakoti,Unakoti (TR),TR,2018-01-01,2026-07-01
+TR|West Tripura,West Tripura,West Tripura (TR),TR,2018-01-01,2026-07-01
+TS|Adilabad,Adilabad,Adilabad (TS),TS,2018-01-01,2026-07-01
+TS|Bhadradri Kothagudem,Bhadradri Kothagudem,Bhadradri Kothagudem (TS),TS,2018-01-01,2026-07-01
+TS|Hanumakonda,Hanumakonda,Hanumakonda (TS),TS,2018-01-01,2026-07-01
+TS|Hyderabad,Hyderabad,Hyderabad (TS),TS,2018-01-01,2026-07-01
+TS|Jagtial,Jagtial,Jagtial (TS),TS,2018-01-01,2026-07-01
+TS|Jangaon,Jangaon,Jangaon (TS),TS,2018-01-01,2026-07-01
+TS|Jayashankar Bhupalpally,Jayashankar Bhupalpally,Jayashankar Bhupalpally (TS),TS,2018-01-01,2026-07-01
+TS|Jogulamba Gadwal,Jogulamba Gadwal,Jogulamba Gadwal (TS),TS,2018-01-01,2026-07-01
+TS|Kamareddy,Kamareddy,Kamareddy (TS),TS,2018-01-01,2026-07-01
+TS|Karimnagar,Karimnagar,Karimnagar (TS),TS,2018-01-01,2026-07-01
+TS|Khammam,Khammam,Khammam (TS),TS,2018-01-01,2026-07-01
+TS|Kumuram Bheem Asifabad,Kumuram Bheem Asifabad,Kumuram Bheem Asifabad (TS),TS,2018-01-01,2026-07-01
+TS|Mahabubabad,Mahabubabad,Mahabubabad (TS),TS,2018-01-01,2026-07-01
+TS|Mahabubnagar,Mahabubnagar,Mahabubnagar (TS),TS,2018-01-01,2026-07-01
+TS|Mancherial,Mancherial,Mancherial (TS),TS,2018-01-01,2026-07-01
+TS|Medak,Medak,Medak (TS),TS,2018-01-01,2026-07-01
+TS|Medchal Malkajgiri,Medchal Malkajgiri,Medchal Malkajgiri (TS),TS,2018-01-01,2026-07-01
+TS|Mulugu,Mulugu,Mulugu (TS),TS,2018-01-01,2026-07-01
+TS|Nagarkurnool,Nagarkurnool,Nagarkurnool (TS),TS,2018-01-01,2026-07-01
+TS|Nalgonda,Nalgonda,Nalgonda (TS),TS,2018-01-01,2026-07-01
+TS|Narayanpet,Narayanpet,Narayanpet (TS),TS,2018-01-01,2026-07-01
+TS|Nirmal,Nirmal,Nirmal (TS),TS,2018-01-01,2026-07-01
+TS|Nizamabad,Nizamabad,Nizamabad (TS),TS,2018-01-01,2026-07-01
+TS|Peddapalli,Peddapalli,Peddapalli (TS),TS,2018-01-01,2026-07-01
+TS|Rajanna Sircilla,Rajanna Sircilla,Rajanna Sircilla (TS),TS,2018-01-01,2026-07-01
+TS|Rangareddy,Rangareddy,Rangareddy (TS),TS,2018-01-01,2026-07-01
+TS|Sangareddy,Sangareddy,Sangareddy (TS),TS,2018-01-01,2026-07-01
+TS|Siddipet,Siddipet,Siddipet (TS),TS,2018-01-01,2026-07-01
+TS|Suryapet,Suryapet,Suryapet (TS),TS,2018-01-01,2026-07-01
+TS|Vikarabad,Vikarabad,Vikarabad (TS),TS,2018-01-01,2026-07-01
+TS|Wanaparthy,Wanaparthy,Wanaparthy (TS),TS,2018-01-01,2026-07-01
+TS|Warangal,Warangal,Warangal (TS),TS,2018-01-01,2026-07-01
+TS|Yadadri Bhuvanagiri,Yadadri Bhuvanagiri,Yadadri Bhuvanagiri (TS),TS,2018-01-01,2026-07-01
+UK|Almora,Almora,Almora (UK),UK,2018-01-01,2026-07-01
+UK|Bageshwar,Bageshwar,Bageshwar (UK),UK,2018-01-01,2026-07-01
+UK|Chamoli,Chamoli,Chamoli (UK),UK,2018-01-01,2026-07-01
+UK|Champawat,Champawat,Champawat (UK),UK,2018-01-01,2026-07-01
+UK|Dehradun,Dehradun,Dehradun (UK),UK,2018-01-01,2026-07-01
+UK|Haridwar,Haridwar,Haridwar (UK),UK,2018-01-01,2026-07-01
+UK|Nainital,Nainital,Nainital (UK),UK,2018-01-01,2026-07-01
+UK|Pauri Garhwal,Pauri Garhwal,Pauri Garhwal (UK),UK,2018-01-01,2026-07-01
+UK|Pithoragarh,Pithoragarh,Pithoragarh (UK),UK,2018-01-01,2026-07-01
+UK|Rudraprayag,Rudraprayag,Rudraprayag (UK),UK,2018-01-01,2026-07-01
+UK|Tehri Garhwal,Tehri Garhwal,Tehri Garhwal (UK),UK,2018-01-01,2026-07-01
+UK|Udham Singh Nagar,Udham Singh Nagar,Udham Singh Nagar (UK),UK,2018-01-01,2026-07-01
+UK|Uttarkashi,Uttarkashi,Uttarkashi (UK),UK,2018-01-01,2026-07-01
+UP|Agra,Agra,Agra (UP),UP,2018-01-01,2026-07-01
+UP|Aligarh,Aligarh,Aligarh (UP),UP,2018-01-01,2026-07-01
+UP|Ambedkar Nagar,Ambedkar Nagar,Ambedkar Nagar (UP),UP,2018-01-01,2026-07-01
+UP|Amethi,Amethi,Amethi (UP),UP,2018-01-01,2026-07-01
+UP|Amroha,Amroha,Amroha (UP),UP,2018-01-01,2026-07-01
+UP|Auraiya,Auraiya,Auraiya (UP),UP,2018-01-01,2026-07-01
+UP|Ayodhya,Ayodhya,Ayodhya (UP),UP,2018-01-01,2026-07-01
+UP|Azamgarh,Azamgarh,Azamgarh (UP),UP,2018-01-01,2026-07-01
+UP|Bagpat,Bagpat,Bagpat (UP),UP,2018-01-01,2026-07-01
+UP|Bahraich,Bahraich,Bahraich (UP),UP,2018-01-01,2026-07-01
+UP|Ballia,Ballia,Ballia (UP),UP,2018-01-01,2026-07-01
+UP|Balrampur,Balrampur,Balrampur (UP),UP,2018-01-01,2026-07-01
+UP|Banda,Banda,Banda (UP),UP,2018-01-01,2026-07-01
+UP|Barabanki,Barabanki,Barabanki (UP),UP,2018-01-01,2026-07-01
+UP|Bareilly,Bareilly,Bareilly (UP),UP,2018-01-01,2026-07-01
+UP|Basti,Basti,Basti (UP),UP,2018-01-01,2026-07-01
+UP|Bhadohi,Bhadohi,Bhadohi (UP),UP,2018-01-01,2026-07-01
+UP|Bijnor,Bijnor,Bijnor (UP),UP,2018-01-01,2026-07-01
+UP|Budaun,Budaun,Budaun (UP),UP,2018-01-01,2026-07-01
+UP|Bulandshahr,Bulandshahr,Bulandshahr (UP),UP,2018-01-01,2026-07-01
+UP|Chandauli,Chandauli,Chandauli (UP),UP,2018-01-01,2026-07-01
+UP|Chitrakoot,Chitrakoot,Chitrakoot (UP),UP,2018-01-01,2026-07-01
+UP|Deoria,Deoria,Deoria (UP),UP,2018-01-01,2026-07-01
+UP|Etah,Etah,Etah (UP),UP,2018-01-01,2026-07-01
+UP|Etawah,Etawah,Etawah (UP),UP,2018-01-01,2026-07-01
+UP|Farrukhabad,Farrukhabad,Farrukhabad (UP),UP,2018-01-01,2026-07-01
+UP|Fatehpur,Fatehpur,Fatehpur (UP),UP,2018-01-01,2026-07-01
+UP|Firozabad,Firozabad,Firozabad (UP),UP,2018-01-01,2026-07-01
+UP|Gautambuddha Nagar,Gautambuddha Nagar,Gautambuddha Nagar (UP),UP,2018-01-01,2026-07-01
+UP|Ghaziabad,Ghaziabad,Ghaziabad (UP),UP,2018-01-01,2026-07-01
+UP|Ghazipur,Ghazipur,Ghazipur (UP),UP,2018-01-01,2026-07-01
+UP|Gonda,Gonda,Gonda (UP),UP,2018-01-01,2026-07-01
+UP|Gorakhpur,Gorakhpur,Gorakhpur (UP),UP,2018-01-01,2026-07-01
+UP|Hamirpur,Hamirpur,Hamirpur (UP),UP,2018-01-01,2026-07-01
+UP|Hapur,Hapur,Hapur (UP),UP,2018-01-01,2026-07-01
+UP|Hardoi,Hardoi,Hardoi (UP),UP,2018-01-01,2026-07-01
+UP|Hathras,Hathras,Hathras (UP),UP,2018-01-01,2026-07-01
+UP|Jalaun,Jalaun,Jalaun (UP),UP,2018-01-01,2026-07-01
+UP|Jaunpur,Jaunpur,Jaunpur (UP),UP,2018-01-01,2026-07-01
+UP|Jhansi,Jhansi,Jhansi (UP),UP,2018-01-01,2026-07-01
+UP|Kannauj,Kannauj,Kannauj (UP),UP,2018-01-01,2026-07-01
+UP|Kanpur Dehat,Kanpur Dehat,Kanpur Dehat (UP),UP,2018-01-01,2026-07-01
+UP|Kanpur Nagar,Kanpur Nagar,Kanpur Nagar (UP),UP,2018-01-01,2026-07-01
+UP|Kasganj,Kasganj,Kasganj (UP),UP,2018-01-01,2026-07-01
+UP|Kaushambi,Kaushambi,Kaushambi (UP),UP,2018-01-01,2026-07-01
+UP|Kushinagar,Kushinagar,Kushinagar (UP),UP,2018-01-01,2026-07-01
+UP|Lakhimpur Kheri,Lakhimpur Kheri,Lakhimpur Kheri (UP),UP,2018-01-01,2026-07-01
+UP|Lalitpur,Lalitpur,Lalitpur (UP),UP,2018-01-01,2026-07-01
+UP|Lucknow,Lucknow,Lucknow (UP),UP,2018-01-01,2026-07-01
+UP|Maharajganj,Maharajganj,Maharajganj (UP),UP,2018-01-01,2026-07-01
+UP|Mahoba,Mahoba,Mahoba (UP),UP,2018-01-01,2026-07-01
+UP|Mainpuri,Mainpuri,Mainpuri (UP),UP,2018-01-01,2026-07-01
+UP|Mathura,Mathura,Mathura (UP),UP,2018-01-01,2026-07-01
+UP|Mau,Mau,Mau (UP),UP,2018-01-01,2026-07-01
+UP|Meerut,Meerut,Meerut (UP),UP,2018-01-01,2026-07-01
+UP|Mirzapur,Mirzapur,Mirzapur (UP),UP,2018-01-01,2026-07-01
+UP|Moradabad,Moradabad,Moradabad (UP),UP,2018-01-01,2026-07-01
+UP|Muzaffarnagar,Muzaffarnagar,Muzaffarnagar (UP),UP,2018-01-01,2026-07-01
+UP|Pilibhit,Pilibhit,Pilibhit (UP),UP,2018-01-01,2026-07-01
+UP|Pratapgarh,Pratapgarh,Pratapgarh (UP),UP,2018-01-01,2026-07-01
+UP|Prayagraj,Prayagraj,Prayagraj (UP),UP,2018-01-01,2026-07-01
+UP|Raebareli,Raebareli,Raebareli (UP),UP,2018-01-01,2026-07-01
+UP|Rampur,Rampur,Rampur (UP),UP,2018-01-01,2026-07-01
+UP|Saharanpur,Saharanpur,Saharanpur (UP),UP,2018-01-01,2026-07-01
+UP|Sambhal,Sambhal,Sambhal (UP),UP,2018-01-01,2026-07-01
+UP|Sant Kabir Nagar,Sant Kabir Nagar,Sant Kabir Nagar (UP),UP,2018-01-01,2026-07-01
+UP|Shahjahanpur,Shahjahanpur,Shahjahanpur (UP),UP,2018-01-01,2026-07-01
+UP|Shamli,Shamli,Shamli (UP),UP,2018-01-01,2026-07-01
+UP|Shravasti,Shravasti,Shravasti (UP),UP,2018-01-01,2026-07-01
+UP|Siddharthnagar,Siddharthnagar,Siddharthnagar (UP),UP,2018-01-01,2026-07-01
+UP|Sitapur,Sitapur,Sitapur (UP),UP,2018-01-01,2026-07-01
+UP|Sonbhadra,Sonbhadra,Sonbhadra (UP),UP,2018-01-01,2026-07-01
+UP|Sultanpur,Sultanpur,Sultanpur (UP),UP,2018-01-01,2026-07-01
+UP|Unnao,Unnao,Unnao (UP),UP,2018-01-01,2026-07-01
+UP|Varanasi,Varanasi,Varanasi (UP),UP,2018-01-01,2026-07-01
+WB|Alipurduar,Alipurduar,Alipurduar (WB),WB,2018-01-01,2026-07-01
+WB|Bankura,Bankura,Bankura (WB),WB,2018-01-01,2026-07-01
+WB|Birbhum,Birbhum,Birbhum (WB),WB,2018-01-01,2026-07-01
+WB|Cooch Behar,Cooch Behar,Cooch Behar (WB),WB,2018-01-01,2026-07-01
+WB|Dakshin Dinajpur,Dakshin Dinajpur,Dakshin Dinajpur (WB),WB,2018-01-01,2026-07-01
+WB|Darjeeling,Darjeeling,Darjeeling (WB),WB,2018-01-01,2026-07-01
+WB|Hooghly,Hooghly,Hooghly (WB),WB,2018-01-01,2026-07-01
+WB|Howrah,Howrah,Howrah (WB),WB,2018-01-01,2026-07-01
+WB|Jalpaiguri,Jalpaiguri,Jalpaiguri (WB),WB,2018-01-01,2026-07-01
+WB|Jhargram,Jhargram,Jhargram (WB),WB,2018-01-01,2026-07-01
+WB|Kalimpong,Kalimpong,Kalimpong (WB),WB,2018-01-01,2026-07-01
+WB|Kolkata,Kolkata,Kolkata (WB),WB,2018-01-01,2026-07-01
+WB|Malda,Malda,Malda (WB),WB,2018-01-01,2026-07-01
+WB|Murshidabad,Murshidabad,Murshidabad (WB),WB,2018-01-01,2026-07-01
+WB|Nadia,Nadia,Nadia (WB),WB,2018-01-01,2026-07-01
+WB|North Twenty Four Parganas,North Twenty Four Parganas,North Twenty Four Parganas (WB),WB,2018-01-01,2026-07-01
+WB|Paschim Bardhaman,Paschim Bardhaman,Paschim Bardhaman (WB),WB,2018-01-01,2026-07-01
+WB|Paschim Medinipur,Paschim Medinipur,Paschim Medinipur (WB),WB,2018-01-01,2026-07-01
+WB|Purba Bardhaman,Purba Bardhaman,Purba Bardhaman (WB),WB,2018-01-01,2026-07-01
+WB|Purba Medinipur,Purba Medinipur,Purba Medinipur (WB),WB,2018-01-01,2026-07-01
+WB|Purulia,Purulia,Purulia (WB),WB,2018-01-01,2026-07-01
+WB|South Twenty Four Parganas,South Twenty Four Parganas,South Twenty Four Parganas (WB),WB,2018-01-01,2026-07-01
+WB|Uttar Dinajpur,Uttar Dinajpur,Uttar Dinajpur (WB),WB,2018-01-01,2026-07-01

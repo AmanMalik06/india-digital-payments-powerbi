@@ -1,0 +1,37 @@
+state_code,state_name,region,state_type
+AN,Andaman & Nicobar Islands,Southern,UT
+AP,Andhra Pradesh,Southern,State
+AR,Arunachal Pradesh,North-Eastern,State
+AS,Assam,North-Eastern,State
+BR,Bihar,Eastern,State
+CH,Chandigarh,Northern,UT
+CG,Chhattisgarh,Central,State
+DH,Dadra & Nagar Haveli & Daman & Diu,Western,UT
+DL,Delhi,Northern,UT
+GA,Goa,Western,State
+GJ,Gujarat,Western,State
+HR,Haryana,Northern,State
+HP,Himachal Pradesh,Northern,State
+JK,Jammu & Kashmir,Northern,UT
+JH,Jharkhand,Eastern,State
+KA,Karnataka,Southern,State
+KL,Kerala,Southern,State
+LA,Ladakh,Northern,UT
+LD,Lakshadweep,Southern,UT
+MP,Madhya Pradesh,Central,State
+MH,Maharashtra,Western,State
+MN,Manipur,North-Eastern,State
+ML,Meghalaya,North-Eastern,State
+MZ,Mizoram,North-Eastern,State
+NL,Nagaland,North-Eastern,State
+OD,Odisha,Eastern,State
+PY,Puducherry,Southern,UT
+PB,Punjab,Northern,State
+RJ,Rajasthan,Northern,State
+SK,Sikkim,North-Eastern,State
+TN,Tamil Nadu,Southern,State
+TS,Telangana,Southern,State
+TR,Tripura,North-Eastern,State
+UP,Uttar Pradesh,Central,State
+UK,Uttarakhand,Central,State
+WB,West Bengal,Eastern,State
