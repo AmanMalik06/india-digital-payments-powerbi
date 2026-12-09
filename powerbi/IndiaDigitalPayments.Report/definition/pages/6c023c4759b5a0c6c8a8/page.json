@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.4.0/schema.json",
+  "name": "6c023c4759b5a0c6c8a8",
+  "displayName": "States",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

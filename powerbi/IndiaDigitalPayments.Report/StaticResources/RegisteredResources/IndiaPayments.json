@@ -1,0 +1,55 @@
+{
+  "name": "India Payments",
+  "dataColors": ["#257DE0", "#F47230", "#00B894", "#F2A600", "#EE7FAC", "#008A17", "#6A4CE2", "#EC4647"],
+  "foreground": "#191919",
+  "foregroundNeutralSecondary": "#666666",
+  "foregroundNeutralTertiary": "#9C9C9C",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F4F5F7",
+  "backgroundNeutral": "#E3E5E8",
+  "tableAccent": "#257DE0",
+  "good": "#008A17",
+  "neutral": "#F2A600",
+  "bad": "#EC4647",
+  "maximum": "#1757AC",
+  "center": "#84B9F3",
+  "minimum": "#CCE3FD",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 22, "color": "#191919" },
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#191919" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 10, "color": "#191919" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 9, "color": "#666666" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E3E5E8" } }, "radius": 8 }],
+        "dropShadow": [{ "show": false }],
+        "padding": [{ "top": 10, "bottom": 8, "left": 12, "right": 12 }],
+        "title": [{ "show": true, "fontSize": 11, "fontColor": { "solid": { "color": "#191919" } }, "fontFamily": "Segoe UI Semibold" }],
+        "valueAxis": [{ "gridlineColor": { "solid": { "color": "#EEEEEE" } }, "gridlineStyle": "solid", "labelColor": { "solid": { "color": "#666666" } } }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#666666" } } }],
+        "legend": [{ "labelColor": { "solid": { "color": "#666666" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F4F5F7" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#F4F5F7" } }, "transparency": 0 }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#191919" } }, "backColor": { "solid": { "color": "#F4F5F7" } } }],
+        "values": [{ "fontColorPrimary": { "solid": { "color": "#191919" } }, "backColorPrimary": { "solid": { "color": "#FFFFFF" } }, "backColorSecondary": { "solid": { "color": "#FAFAFB" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "border": [{ "show": false }],
+        "background": [{ "show": false }]
+      }
+    }
+  }
+}
