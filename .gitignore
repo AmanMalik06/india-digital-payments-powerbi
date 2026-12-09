@@ -1,0 +1,12 @@
+# raw PhonePe Pulse clone (big, re-download with the etl script)
+pulse/
+data/raw/
+
+# Power BI local stuff
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+__pycache__/
+.venv/
+*.pyc
+.ipynb_checkpoints/
