@@ -1,0 +1,120 @@
+/// Transaction count per state per quarter split into P2P, Retail (merchant) and Utility. Pulse only gives counts here, no rupee value.
+table 'Category Payments'
+
+	measure 'Category Txns' = SUM ( 'Category Payments'[Txn Count] )
+		formatString: #,0
+		displayFolder: Payment Mix
+
+	measure 'Category Txns (cr)' = DIVIDE ( [Category Txns], 1E7 )
+		formatString: #,0.00
+		displayFolder: Payment Mix
+
+	/// Share of the category in all transactions of the current filter context
+	measure 'Category Share' =
+			DIVIDE (
+			    [Category Txns],
+			    CALCULATE ( [Category Txns], REMOVEFILTERS ( 'Category Payments'[Category] ) )
+			)
+		formatString: 0.0%
+		displayFolder: Payment Mix
+
+	measure 'Retail Share' =
+			DIVIDE (
+			    CALCULATE ( [Category Txns], 'Category Payments'[Category] = "Retail" ),
+			    CALCULATE ( [Category Txns], REMOVEFILTERS ( 'Category Payments'[Category] ) )
+			)
+		formatString: 0.0%
+		displayFolder: Payment Mix
+
+	measure 'P2P Share' =
+			DIVIDE (
+			    CALCULATE ( [Category Txns], 'Category Payments'[Category] = "P2P" ),
+			    CALCULATE ( [Category Txns], REMOVEFILTERS ( 'Category Payments'[Category] ) )
+			)
+		formatString: 0.0%
+		displayFolder: Payment Mix
+
+	measure 'Utility Share' =
+			DIVIDE (
+			    CALCULATE ( [Category Txns], 'Category Payments'[Category] = "Utility" ),
+			    CALCULATE ( [Category Txns], REMOVEFILTERS ( 'Category Payments'[Category] ) )
+			)
+		formatString: 0.0%
+		displayFolder: Payment Mix
+
+	measure 'Mix Latest Quarter Date' = MAX ( 'Category Payments'[Quarter Start] )
+		formatString: dd mmm yyyy
+		isHidden
+		displayFolder: Payment Mix
+
+	measure 'Retail Share (Latest Qtr)' =
+			VAR q = [Mix Latest Quarter Date]
+			RETURN
+			    CALCULATE ( [Retail Share], 'Date'[Date] = q )
+		formatString: 0.0%
+		displayFolder: Payment Mix
+
+	measure 'P2P Share (Latest Qtr)' =
+			VAR q = [Mix Latest Quarter Date]
+			RETURN
+			    CALCULATE ( [P2P Share], 'Date'[Date] = q )
+		formatString: 0.0%
+		displayFolder: Payment Mix
+
+	measure 'Utility Share (Latest Qtr)' =
+			VAR q = [Mix Latest Quarter Date]
+			RETURN
+			    CALCULATE ( [Utility Share], 'Date'[Date] = q )
+		formatString: 0.0%
+		displayFolder: Payment Mix
+
+	/// Change in retail share against the same quarter a year earlier, in percentage points
+	measure 'Retail Share Change YoY (pp)' =
+			VAR q = [Mix Latest Quarter Date]
+			VAR CurrentShare = CALCULATE ( [Retail Share], 'Date'[Date] = q )
+			VAR LastYearShare =
+			    CALCULATE ( [Retail Share], REMOVEFILTERS ( 'Date' ), 'Date'[Date] = EDATE ( q, -12 ) )
+			RETURN
+			    IF ( NOT ISBLANK ( LastYearShare ), ( CurrentShare - LastYearShare ) * 100 )
+		formatString: +0.0" pp";-0.0" pp";0.0" pp"
+		displayFolder: Payment Mix
+
+	column 'State Code'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: State Code
+
+	column 'Quarter Start'
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		sourceColumn: Quarter Start
+
+	column Category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Category
+
+	column 'Txn Count'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Txn Count
+
+	partition 'Category Payments' = m
+		mode: import
+		source = ```
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_state_category.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Renamed = Table.RenameColumns(Headers, {
+				        {"state_code", "State Code"}, {"quarter_start", "Quarter Start"}, {"category", "Category"}, {"txn_count", "Txn Count"}}),
+				    Typed = Table.TransformColumnTypes(Renamed, {
+				        {"State Code", type text}, {"Quarter Start", type date}, {"Category", type text}, {"Txn Count", Int64.Type}}, "en-US")
+				in
+				    Typed
+				```
+

@@ -1,0 +1,379 @@
+/// District x quarter fact table: transaction count and value, plus registered users and merchants (cumulative counts at the end of each quarter).
+table Payments
+
+	measure Transactions = SUM ( Payments[Txn Count] )
+		formatString: #,0
+		displayFolder: Core
+
+	measure 'Transaction Value' = SUM ( Payments[Txn Value INR] )
+		formatString: "₹"#,0
+		displayFolder: Core
+
+	measure 'Avg Ticket Size' = DIVIDE ( [Transaction Value], [Transactions] )
+		formatString: "₹"#,0
+		displayFolder: Core
+
+	/// Last quarter with data in the current filter context. Users and merchants are running totals, so they are read at this quarter instead of being summed.
+	measure 'Latest Quarter Date' = MAX ( Payments[Quarter Start] )
+		formatString: dd mmm yyyy
+		isHidden
+		displayFolder: Helpers
+
+	measure 'Latest Quarter' =
+			VAR q = [Latest Quarter Date]
+			RETURN
+			    IF ( NOT ISBLANK ( q ), "Q" & ROUNDUP ( MONTH ( q ) / 3, 0 ) & " " & YEAR ( q ) )
+		displayFolder: Helpers
+
+	measure 'Registered Users' =
+			VAR q = [Latest Quarter Date]
+			RETURN
+			    CALCULATE ( SUM ( Payments[Registered Users] ), Payments[Quarter Start] = q )
+		formatString: #,0
+		displayFolder: Core
+
+	measure 'Registered Merchants' =
+			VAR q = [Latest Quarter Date]
+			RETURN
+			    CALCULATE ( SUM ( Payments[Registered Merchants] ), Payments[Quarter Start] = q )
+		formatString: #,0
+		displayFolder: Core
+
+	/// Average of (transactions / registered users) across the quarters in view
+	measure 'Txns per User (Qtr)' =
+			AVERAGEX (
+			    VALUES ( 'Date'[Year Quarter No] ),
+			    DIVIDE ( [Transactions], [Registered Users] )
+			)
+		formatString: #,0.0
+		displayFolder: Core
+
+	measure 'Merchants per 1K Users' =
+			VAR Users = [Registered Users]
+			RETURN
+			    IF ( Users > 0, DIVIDE ( [Registered Merchants], Users ) * 1000 )
+		formatString: #,0.0
+		displayFolder: Core
+
+	measure 'Value (₹ lakh cr)' = DIVIDE ( [Transaction Value], 1E12 )
+		formatString: #,0.00
+		displayFolder: Display Units
+
+	measure 'Value (₹ cr)' = DIVIDE ( [Transaction Value], 1E7 )
+		formatString: #,0
+		displayFolder: Display Units
+
+	measure 'Transactions (cr)' = DIVIDE ( [Transactions], 1E7 )
+		formatString: #,0.00
+		displayFolder: Display Units
+
+	measure 'Users (cr)' = DIVIDE ( [Registered Users], 1E7 )
+		formatString: #,0.00
+		displayFolder: Display Units
+
+	measure 'Merchants (lakh)' = DIVIDE ( [Registered Merchants], 1E5 )
+		formatString: #,0.0
+		displayFolder: Display Units
+
+	measure 'Value (Latest Qtr)' =
+			VAR q = [Latest Quarter Date]
+			RETURN
+			    CALCULATE ( [Transaction Value], 'Date'[Date] = q )
+		formatString: "₹"#,0
+		displayFolder: Latest Quarter
+
+	measure 'Value (Same Qtr LY)' =
+			VAR q = [Latest Quarter Date]
+			RETURN
+			    CALCULATE ( [Transaction Value], REMOVEFILTERS ( 'Date' ), 'Date'[Date] = EDATE ( q, -12 ) )
+		formatString: "₹"#,0
+		displayFolder: Latest Quarter
+
+	measure 'Value YoY % (Latest Qtr)' =
+			VAR Cur = [Value (Latest Qtr)]
+			VAR LY = [Value (Same Qtr LY)]
+			RETURN
+			    IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Latest Quarter
+
+	measure 'Transactions (Latest Qtr)' =
+			VAR q = [Latest Quarter Date]
+			RETURN
+			    CALCULATE ( [Transactions], 'Date'[Date] = q )
+		formatString: #,0
+		displayFolder: Latest Quarter
+
+	measure 'Transactions (Same Qtr LY)' =
+			VAR q = [Latest Quarter Date]
+			RETURN
+			    CALCULATE ( [Transactions], REMOVEFILTERS ( 'Date' ), 'Date'[Date] = EDATE ( q, -12 ) )
+		formatString: #,0
+		displayFolder: Latest Quarter
+
+	measure 'Transactions YoY % (Latest Qtr)' =
+			VAR Cur = [Transactions (Latest Qtr)]
+			VAR LY = [Transactions (Same Qtr LY)]
+			RETURN
+			    IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Latest Quarter
+
+	measure 'Avg Ticket (Latest Qtr)' = DIVIDE ( [Value (Latest Qtr)], [Transactions (Latest Qtr)] )
+		formatString: "₹"#,0
+		displayFolder: Latest Quarter
+
+	measure 'Avg Ticket YoY % (Latest Qtr)' =
+			VAR Cur = [Avg Ticket (Latest Qtr)]
+			VAR LY = DIVIDE ( [Value (Same Qtr LY)], [Transactions (Same Qtr LY)] )
+			RETURN
+			    IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Latest Quarter
+
+	measure 'Users (Same Qtr LY)' =
+			VAR q = [Latest Quarter Date]
+			RETURN
+			    CALCULATE ( SUM ( Payments[Registered Users] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
+		formatString: #,0
+		displayFolder: Latest Quarter
+
+	measure 'Users YoY % (Latest Qtr)' =
+			VAR Cur = [Registered Users]
+			VAR LY = [Users (Same Qtr LY)]
+			RETURN
+			    IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Latest Quarter
+
+	measure 'Merchants (Same Qtr LY)' =
+			VAR q = [Latest Quarter Date]
+			RETURN
+			    CALCULATE ( SUM ( Payments[Registered Merchants] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
+		formatString: #,0
+		displayFolder: Latest Quarter
+
+	measure 'Merchants YoY % (Latest Qtr)' =
+			VAR Cur = [Registered Merchants]
+			VAR LY = [Merchants (Same Qtr LY)]
+			RETURN
+			    IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Latest Quarter
+
+	measure 'Value Latest Qtr (₹ lakh cr)' = DIVIDE ( [Value (Latest Qtr)], 1E12 )
+		formatString: "₹"#,0.00" lakh cr"
+		displayFolder: Latest Quarter
+
+	measure 'Transactions Latest Qtr (cr)' = DIVIDE ( [Transactions (Latest Qtr)], 1E7 )
+		formatString: #,0" cr"
+		displayFolder: Latest Quarter
+
+	measure 'Users Latest Qtr (cr)' = DIVIDE ( [Registered Users], 1E7 )
+		formatString: #,0.0" cr"
+		displayFolder: Latest Quarter
+
+	measure 'Merchants Latest Qtr (cr)' = DIVIDE ( [Registered Merchants], 1E7 )
+		formatString: #,0.00" cr"
+		displayFolder: Latest Quarter
+
+	measure 'Value YoY Label' =
+			VAR Chg = [Value YoY % (Latest Qtr)]
+			RETURN
+			    IF ( ISBLANK ( Chg ), "no data for a year earlier", IF ( Chg >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Chg ), "0.0%" ) & " vs same quarter last year" )
+		displayFolder: Labels
+
+	measure 'Transactions YoY Label' =
+			VAR Chg = [Transactions YoY % (Latest Qtr)]
+			RETURN
+			    IF ( ISBLANK ( Chg ), "no data for a year earlier", IF ( Chg >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Chg ), "0.0%" ) & " vs same quarter last year" )
+		displayFolder: Labels
+
+	measure 'Avg Ticket YoY Label' =
+			VAR Chg = [Avg Ticket YoY % (Latest Qtr)]
+			RETURN
+			    IF ( ISBLANK ( Chg ), "no data for a year earlier", IF ( Chg >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Chg ), "0.0%" ) & " vs same quarter last year" )
+		displayFolder: Labels
+
+	measure 'Users YoY Label' =
+			VAR Chg = [Users YoY % (Latest Qtr)]
+			RETURN
+			    IF ( ISBLANK ( Chg ), "no data for a year earlier", IF ( Chg >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Chg ), "0.0%" ) & " vs same quarter last year" )
+		displayFolder: Labels
+
+	measure 'Merchants YoY Label' =
+			VAR Chg = [Merchants YoY % (Latest Qtr)]
+			RETURN
+			    IF ( ISBLANK ( Chg ), "no data for a year earlier", IF ( Chg >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Chg ), "0.0%" ) & " vs same quarter last year" )
+		displayFolder: Labels
+
+	measure 'Period Label' =
+			VAR FirstQ = MIN ( Payments[Quarter Start] )
+			VAR LastQ = [Latest Quarter Date]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( LastQ ),
+			        "Q" & ROUNDUP ( MONTH ( FirstQ ) / 3, 0 ) & " " & YEAR ( FirstQ ) & " to Q" & ROUNDUP ( MONTH ( LastQ ) / 3, 0 ) & " " & YEAR ( LastQ )
+			            & "  |  cards show " & [Latest Quarter]
+			    )
+		displayFolder: Labels
+
+	/// Same period one year back, limited to quarters that actually have data, so a part-year 2026 is compared with the same quarters of 2025
+	measure 'Value PY' =
+			VAR LastDataDay = EOMONTH ( CALCULATE ( MAX ( Payments[Quarter Start] ), REMOVEFILTERS () ), 2 )
+			VAR DatesWithData = FILTER ( VALUES ( 'Date'[Date] ), 'Date'[Date] <= LastDataDay )
+			RETURN
+			    IF ( NOT ISBLANK ( [Transaction Value] ), CALCULATE ( [Transaction Value], SAMEPERIODLASTYEAR ( DatesWithData ) ) )
+		formatString: "₹"#,0
+		displayFolder: Time Intelligence
+
+	measure 'Value YoY %' =
+			VAR PY = [Value PY]
+			RETURN
+			    IF ( NOT ISBLANK ( PY ), DIVIDE ( [Transaction Value] - PY, PY ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+
+	measure 'Transactions PY' =
+			VAR LastDataDay = EOMONTH ( CALCULATE ( MAX ( Payments[Quarter Start] ), REMOVEFILTERS () ), 2 )
+			VAR DatesWithData = FILTER ( VALUES ( 'Date'[Date] ), 'Date'[Date] <= LastDataDay )
+			RETURN
+			    IF ( NOT ISBLANK ( [Transactions] ), CALCULATE ( [Transactions], SAMEPERIODLASTYEAR ( DatesWithData ) ) )
+		formatString: #,0
+		displayFolder: Time Intelligence
+
+	measure 'Transactions YoY %' =
+			VAR PY = [Transactions PY]
+			RETURN
+			    IF ( NOT ISBLANK ( PY ), DIVIDE ( [Transactions] - PY, PY ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+
+	measure 'Value QoQ %' =
+			VAR PQ = CALCULATE ( [Transaction Value], DATEADD ( 'Date'[Date], -1, QUARTER ) )
+			RETURN
+			    IF ( NOT ISBLANK ( PQ ) && NOT ISBLANK ( [Transaction Value] ), DIVIDE ( [Transaction Value] - PQ, PQ ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Time Intelligence
+
+	/// Fiscal year to date, Indian FY ending 31 March
+	measure 'Value FYTD' =
+			IF ( NOT ISBLANK ( [Transaction Value] ), TOTALYTD ( [Transaction Value], 'Date'[Date], "3/31" ) )
+		formatString: "₹"#,0
+		displayFolder: Time Intelligence
+
+	measure 'Value Rolling 4Q' =
+			VAR LastDay = MAX ( 'Date'[Date] )
+			RETURN
+			    IF ( NOT ISBLANK ( [Transaction Value] ), CALCULATE ( [Transaction Value], DATESINPERIOD ( 'Date'[Date], LastDay, -12, MONTH ) ) )
+		formatString: "₹"#,0
+		displayFolder: Time Intelligence
+
+	measure 'Value Rolling 4Q (₹ lakh cr)' = DIVIDE ( [Value Rolling 4Q], 1E12 )
+		formatString: #,0.00
+		displayFolder: Time Intelligence
+
+	measure 'Value Share of India' =
+			DIVIDE (
+			    [Transaction Value],
+			    CALCULATE ( [Transaction Value], REMOVEFILTERS ( 'State' ), REMOVEFILTERS ( 'District' ) )
+			)
+		formatString: 0.0%
+		displayFolder: Share & Rank
+
+	measure 'State Rank' =
+			IF ( HASONEVALUE ( 'State'[State] ), RANKX ( ALLSELECTED ( 'State'[State] ), [Transaction Value] ) )
+		formatString: 0
+		displayFolder: Share & Rank
+
+	measure 'Top 10 Districts Share' =
+			VAR Total = [Transaction Value]
+			VAR Top10 = TOPN ( 10, VALUES ( 'District'[District] ), [Transaction Value] )
+			RETURN
+			    DIVIDE ( SUMX ( Top10, [Transaction Value] ), Total )
+		formatString: 0.0%
+		displayFolder: Share & Rank
+
+	/// How many of the biggest districts it takes to cover half of the transaction value in view
+	measure 'Districts for Half the Value' =
+			VAR Half = [Transaction Value] / 2
+			VAR ByDistrict =
+			    FILTER ( ADDCOLUMNS ( VALUES ( 'District'[District] ), "@Value", [Transaction Value] ), [@Value] > 0 )
+			VAR Running =
+			    ADDCOLUMNS (
+			        ByDistrict,
+			        "@Cumulative",
+			            VAR ThisValue = [@Value]
+			            RETURN SUMX ( FILTER ( ByDistrict, [@Value] >= ThisValue ), [@Value] )
+			    )
+			RETURN
+			    IF ( NOT ISBLANK ( Half ), COUNTROWS ( FILTER ( Running, [@Cumulative] < Half ) ) + 1 )
+		formatString: #,0
+		displayFolder: Share & Rank
+
+	measure 'Districts with Payments' =
+			CALCULATE ( DISTINCTCOUNT ( Payments[District Key] ), Payments[Txn Count] > 0 )
+		formatString: #,0
+		displayFolder: Share & Rank
+
+	column 'District Key'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: District Key
+
+	column 'Quarter Start'
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		sourceColumn: Quarter Start
+
+	column 'Txn Count'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Txn Count
+
+	column 'Txn Value INR'
+		dataType: double
+		isHidden
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Txn Value INR
+
+	column 'Registered Users'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Registered Users
+
+	column 'Registered Merchants'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Registered Merchants
+
+	partition Payments = m
+		mode: import
+		source = ```
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_district_quarter.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // state_code is already on the District table, no need to carry it here
+				    Removed = Table.RemoveColumns(Headers, {"state_code"}),
+				    // blanks in the CSV mean "not reported" (mostly merchants before 2020), keep them as null
+				    Blanks = Table.ReplaceValue(Removed, "", null, Replacer.ReplaceValue, {"txn_count", "txn_value_inr", "registered_users", "registered_merchants"}),
+				    Renamed = Table.RenameColumns(Blanks, {
+				        {"district_key", "District Key"}, {"quarter_start", "Quarter Start"}, {"txn_count", "Txn Count"},
+				        {"txn_value_inr", "Txn Value INR"}, {"registered_users", "Registered Users"}, {"registered_merchants", "Registered Merchants"}}),
+				    Typed = Table.TransformColumnTypes(Renamed, {
+				        {"District Key", type text}, {"Quarter Start", type date}, {"Txn Count", Int64.Type},
+				        {"Txn Value INR", type number}, {"Registered Users", Int64.Type}, {"Registered Merchants", Int64.Type}}, "en-US")
+				in
+				    Typed
+				```
+

@@ -1,0 +1,37 @@
+/// 28 states and 8 union territories. Region follows the zonal council grouping.
+table State
+
+	column 'State Code'
+		dataType: string
+		isHidden
+		isKey
+		summarizeBy: none
+		sourceColumn: State Code
+
+	column State
+		dataType: string
+		summarizeBy: none
+		sourceColumn: State
+
+	column Region
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Region
+
+	column 'State Type'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: State Type
+
+	partition State = m
+		mode: import
+		source = ```
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_state.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Renamed = Table.RenameColumns(Headers, {{"state_code", "State Code"}, {"state_name", "State"}, {"region", "Region"}, {"state_type", "State Type"}}),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"State Code", type text}, {"State", type text}, {"Region", type text}, {"State Type", type text}})
+				in
+				    Typed
+				```
+

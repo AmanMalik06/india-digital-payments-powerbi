@@ -1,0 +1,54 @@
+/// One row per district. A handful of names repeat across states, so visuals use the label with the state code.
+table District
+
+	column 'District Key'
+		dataType: string
+		isHidden
+		isKey
+		summarizeBy: none
+		sourceColumn: District Key
+
+	column 'District Name'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: District Name
+
+	column District
+		dataType: string
+		summarizeBy: none
+		sourceColumn: District
+
+	column 'State Code'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: State Code
+
+	column 'First Quarter'
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: First Quarter
+
+	column 'Last Quarter'
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: Last Quarter
+
+	partition District = m
+		mode: import
+		source = ```
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_district.csv"), [Delimiter = ",", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Renamed = Table.RenameColumns(Headers, {
+				        {"district_key", "District Key"}, {"district_name", "District Name"}, {"district_label", "District"},
+				        {"state_code", "State Code"}, {"first_quarter", "First Quarter"}, {"last_quarter", "Last Quarter"}}),
+				    Typed = Table.TransformColumnTypes(Renamed, {
+				        {"District Key", type text}, {"District Name", type text}, {"District", type text},
+				        {"State Code", type text}, {"First Quarter", type date}, {"Last Quarter", type date}}, "en-US")
+				in
+				    Typed
+				```
+

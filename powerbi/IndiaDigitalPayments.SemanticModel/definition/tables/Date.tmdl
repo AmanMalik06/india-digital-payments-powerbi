@@ -1,0 +1,84 @@
+/// Daily calendar from Jan 2018 to Dec 2026. Fiscal year follows the Indian Apr-Mar cycle.
+table Date
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year
+
+	column 'Quarter No'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Quarter No
+
+	column Quarter
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Quarter
+		sortByColumn: 'Quarter No'
+
+	column 'Year Quarter No'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year Quarter No
+
+	column 'Year Quarter'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Year Quarter
+		sortByColumn: 'Year Quarter No'
+
+	column 'Quarter Start'
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: Quarter Start
+
+	column 'Fiscal Year No'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Fiscal Year No
+
+	column 'Fiscal Year'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Fiscal Year
+		sortByColumn: 'Fiscal Year No'
+
+	partition Date = m
+		mode: import
+		source = ```
+				let
+				    StartDate = #date(2018, 1, 1),
+				    EndDate = #date(2026, 12, 31),
+				    Dates = List.Dates(StartDate, Duration.Days(EndDate - StartDate) + 1, #duration(1, 0, 0, 0)),
+				    Calendar = Table.FromList(Dates, Splitter.SplitByNothing(), {"Date"}),
+				    AddYear = Table.AddColumn(Calendar, "Year", each Date.Year([Date]), Int64.Type),
+				    AddQuarterNo = Table.AddColumn(AddYear, "Quarter No", each Date.QuarterOfYear([Date]), Int64.Type),
+				    AddQuarter = Table.AddColumn(AddQuarterNo, "Quarter", each "Q" & Text.From([Quarter No]), type text),
+				    AddYearQuarterNo = Table.AddColumn(AddQuarter, "Year Quarter No", each [Year] * 10 + [Quarter No], Int64.Type),
+				    AddYearQuarter = Table.AddColumn(AddYearQuarterNo, "Year Quarter", each Text.From([Year]) & " Q" & Text.From([Quarter No]), type text),
+				    AddQuarterStart = Table.AddColumn(AddYearQuarter, "Quarter Start", each Date.StartOfQuarter([Date]), type date),
+				    // Indian fiscal year: Apr 2025 - Mar 2026 is FY26
+				    AddFiscalYearNo = Table.AddColumn(AddQuarterStart, "Fiscal Year No", each if Date.Month([Date]) >= 4 then [Year] + 1 else [Year], Int64.Type),
+				    AddFiscalYear = Table.AddColumn(AddFiscalYearNo, "Fiscal Year", each "FY" & Text.End(Text.From([Fiscal Year No]), 2), type text),
+				    Typed = Table.TransformColumnTypes(AddFiscalYear, {{"Date", type date}})
+				in
+				    Typed
+				```
+

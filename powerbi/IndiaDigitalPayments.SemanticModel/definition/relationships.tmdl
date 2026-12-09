@@ -1,0 +1,20 @@
+relationship 195e8173-5a44-4090-b6b1-6c1ddf3440e3
+	fromColumn: Payments.'District Key'
+	toColumn: District.'District Key'
+
+relationship 17a3aec9-10d7-4221-9f2e-0d9b40d35ce0
+	fromColumn: District.'State Code'
+	toColumn: State.'State Code'
+
+relationship 797b918c-386c-4a0a-b7d8-f8366aaea114
+	fromColumn: Payments.'Quarter Start'
+	toColumn: Date.Date
+
+relationship 29a29939-0ddb-47c6-a6d0-d4ec2f663a2e
+	fromColumn: 'Category Payments'.'State Code'
+	toColumn: State.'State Code'
+
+relationship f51dc929-8468-452e-9ae3-52eb46da7a31
+	fromColumn: 'Category Payments'.'Quarter Start'
+	toColumn: Date.Date
+
