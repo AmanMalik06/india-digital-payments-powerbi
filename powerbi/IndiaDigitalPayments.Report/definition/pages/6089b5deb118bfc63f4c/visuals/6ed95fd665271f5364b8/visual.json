@@ -19,11 +19,19 @@
               {
                 "textRuns": [
                   {
+                    "value": "▍",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "20pt",
+                      "color": "#338CED"
+                    }
+                  },
+                  {
                     "value": "Districts: where the money actually moves",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "20pt",
-                      "color": "#191919"
+                      "color": "#F2F3F5"
                     }
                   }
                 ]
