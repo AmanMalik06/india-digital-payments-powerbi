@@ -128,7 +128,7 @@ You need [Power BI Desktop](https://apps.microsoft.com/detail/9ntxr16hnw1t) (fre
 
 1. Clone the repo.
 2. Open `powerbi/IndiaDigitalPayments.pbip`. It's a Power BI project, so the model (TMDL) and the report pages are plain text files you can read and diff on GitHub.
-3. The report loads the CSVs in `data/processed`. If your copy isn't at `C:\New folder\india-digital-payments-powerbi`, go to **Transform data > Edit parameters**, point `DataFolder` at your `data\processed\` folder (keep the trailing backslash) and hit **Refresh**.
+3. The report loads the CSVs in `data/processed`. If your copy isn't at `D:\New folder\india-digital-payments-powerbi`, go to **Transform data > Edit parameters**, point `DataFolder` at your `data\processed\` folder (keep the trailing backslash) and hit **Refresh**.
 
 ### Rebuilding the CSVs from the raw dump
 

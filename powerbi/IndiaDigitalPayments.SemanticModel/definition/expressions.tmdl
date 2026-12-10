@@ -1,3 +1,3 @@
 /// Folder that holds the CSVs from etl/build_dataset.py. Change this to wherever you cloned the repo (keep the trailing backslash).
-expression DataFolder = "C:\New folder\india-digital-payments-powerbi\data\processed\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+expression DataFolder = "D:\New folder\india-digital-payments-powerbi\data\processed\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 
