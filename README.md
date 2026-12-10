@@ -49,8 +49,8 @@ erDiagram
         date Quarter_Start
         int Txn_Count
         double Txn_Value_INR
-        int Registered_Users
-        int Registered_Merchants
+        int Users_Cumulative
+        int Merchants_Cumulative
     }
     "Category Payments" {
         string State_Code
@@ -89,7 +89,7 @@ There are 60 measures, grouped into display folders (Core, Latest Quarter, Time 
 Registered Users =
 VAR q = [Latest Quarter Date]
 RETURN
-    CALCULATE ( SUM ( Payments[Registered Users] ), Payments[Quarter Start] = q )
+    CALCULATE ( SUM ( Payments[Users Cumulative] ), Payments[Quarter Start] = q )
 ```
 
 **Year-over-year with a part year.** 2026 only has three quarters so far. A plain `SAMEPERIODLASTYEAR` over the full year would compare Q1-Q3 2026 with all of 2025 and make growth look negative. So the dates are trimmed to the quarters that actually have data before shifting them back a year:

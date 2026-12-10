@@ -30,13 +30,13 @@
 [Registered Users] =
     VAR q = [Latest Quarter Date]
     RETURN
-        CALCULATE ( SUM ( Payments[Registered Users] ), Payments[Quarter Start] = q )
+        CALCULATE ( SUM ( Payments[Users Cumulative] ), Payments[Quarter Start] = q )
 
 // folder: Core, format: #,0
 [Registered Merchants] =
     VAR q = [Latest Quarter Date]
     RETURN
-        CALCULATE ( SUM ( Payments[Registered Merchants] ), Payments[Quarter Start] = q )
+        CALCULATE ( SUM ( Payments[Merchants Cumulative] ), Payments[Quarter Start] = q )
 
 // Average of (transactions / registered users) across the quarters in view
 // folder: Core, format: #,0.0
@@ -125,7 +125,7 @@
 [Users (Same Qtr LY)] =
     VAR q = [Latest Quarter Date]
     RETURN
-        CALCULATE ( SUM ( Payments[Registered Users] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
+        CALCULATE ( SUM ( Payments[Users Cumulative] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
 
 // folder: Latest Quarter, format: +0.0%;-0.0%;0.0%
 [Users YoY % (Latest Qtr)] =
@@ -138,7 +138,7 @@
 [Merchants (Same Qtr LY)] =
     VAR q = [Latest Quarter Date]
     RETURN
-        CALCULATE ( SUM ( Payments[Registered Merchants] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
+        CALCULATE ( SUM ( Payments[Merchants Cumulative] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
 
 // folder: Latest Quarter, format: +0.0%;-0.0%;0.0%
 [Merchants YoY % (Latest Qtr)] =

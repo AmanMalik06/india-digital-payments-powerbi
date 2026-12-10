@@ -28,14 +28,14 @@ table Payments
 	measure 'Registered Users' =
 			VAR q = [Latest Quarter Date]
 			RETURN
-			    CALCULATE ( SUM ( Payments[Registered Users] ), Payments[Quarter Start] = q )
+			    CALCULATE ( SUM ( Payments[Users Cumulative] ), Payments[Quarter Start] = q )
 		formatString: #,0
 		displayFolder: Core
 
 	measure 'Registered Merchants' =
 			VAR q = [Latest Quarter Date]
 			RETURN
-			    CALCULATE ( SUM ( Payments[Registered Merchants] ), Payments[Quarter Start] = q )
+			    CALCULATE ( SUM ( Payments[Merchants Cumulative] ), Payments[Quarter Start] = q )
 		formatString: #,0
 		displayFolder: Core
 
@@ -134,7 +134,7 @@ table Payments
 	measure 'Users (Same Qtr LY)' =
 			VAR q = [Latest Quarter Date]
 			RETURN
-			    CALCULATE ( SUM ( Payments[Registered Users] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
+			    CALCULATE ( SUM ( Payments[Users Cumulative] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
 		formatString: #,0
 		displayFolder: Latest Quarter
 
@@ -149,7 +149,7 @@ table Payments
 	measure 'Merchants (Same Qtr LY)' =
 			VAR q = [Latest Quarter Date]
 			RETURN
-			    CALCULATE ( SUM ( Payments[Registered Merchants] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
+			    CALCULATE ( SUM ( Payments[Merchants Cumulative] ), REMOVEFILTERS ( 'Date' ), Payments[Quarter Start] = EDATE ( q, -12 ) )
 		formatString: #,0
 		displayFolder: Latest Quarter
 
@@ -343,19 +343,19 @@ table Payments
 		summarizeBy: sum
 		sourceColumn: Txn Value INR
 
-	column 'Registered Users'
+	column 'Users Cumulative'
 		dataType: int64
 		isHidden
 		formatString: #,0
 		summarizeBy: none
-		sourceColumn: Registered Users
+		sourceColumn: Users Cumulative
 
-	column 'Registered Merchants'
+	column 'Merchants Cumulative'
 		dataType: int64
 		isHidden
 		formatString: #,0
 		summarizeBy: none
-		sourceColumn: Registered Merchants
+		sourceColumn: Merchants Cumulative
 
 	partition Payments = m
 		mode: import
@@ -369,10 +369,10 @@ table Payments
 				    Blanks = Table.ReplaceValue(Removed, "", null, Replacer.ReplaceValue, {"txn_count", "txn_value_inr", "registered_users", "registered_merchants"}),
 				    Renamed = Table.RenameColumns(Blanks, {
 				        {"district_key", "District Key"}, {"quarter_start", "Quarter Start"}, {"txn_count", "Txn Count"},
-				        {"txn_value_inr", "Txn Value INR"}, {"registered_users", "Registered Users"}, {"registered_merchants", "Registered Merchants"}}),
+				        {"txn_value_inr", "Txn Value INR"}, {"registered_users", "Users Cumulative"}, {"registered_merchants", "Merchants Cumulative"}}),
 				    Typed = Table.TransformColumnTypes(Renamed, {
 				        {"District Key", type text}, {"Quarter Start", type date}, {"Txn Count", Int64.Type},
-				        {"Txn Value INR", type number}, {"Registered Users", Int64.Type}, {"Registered Merchants", Int64.Type}}, "en-US")
+				        {"Txn Value INR", type number}, {"Users Cumulative", Int64.Type}, {"Merchants Cumulative", Int64.Type}}, "en-US")
 				in
 				    Typed
 				```
