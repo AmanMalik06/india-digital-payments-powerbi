@@ -3,9 +3,9 @@
   "name": "558811e47ecbc10c44cb",
   "position": {
     "x": 24,
-    "y": 452,
+    "y": 442,
     "z": 18000,
-    "height": 256,
+    "height": 268,
     "width": 614,
     "tabOrder": 18000
   },
@@ -131,14 +131,14 @@
             "innerPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "12L"
+                  "Value": "8L"
                 }
               }
             },
             "maxMarginFactor": {
               "expr": {
                 "Literal": {
-                  "Value": "45L"
+                  "Value": "50L"
                 }
               }
             },
