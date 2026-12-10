@@ -76,7 +76,7 @@ table 'Category Payments'
 			    CALCULATE ( [Retail Share], REMOVEFILTERS ( 'Date' ), 'Date'[Date] = EDATE ( q, -12 ) )
 			RETURN
 			    IF ( NOT ISBLANK ( LastYearShare ), ( CurrentShare - LastYearShare ) * 100 )
-		formatString: +0.0" pp";-0.0" pp";0.0" pp"
+		formatString: "+0.0"" pp"";-0.0"" pp"";0.0"" pp"""
 		displayFolder: Payment Mix
 
 	column 'State Code'

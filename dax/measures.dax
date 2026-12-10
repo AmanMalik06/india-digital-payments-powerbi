@@ -7,11 +7,11 @@
 [Transactions] =
     SUM ( Payments[Txn Count] )
 
-// folder: Core, format: "₹"#,0
+// folder: Core, format: """₹""#,0"
 [Transaction Value] =
     SUM ( Payments[Txn Value INR] )
 
-// folder: Core, format: "₹"#,0
+// folder: Core, format: """₹""#,0"
 [Avg Ticket Size] =
     DIVIDE ( [Transaction Value], [Transactions] )
 
@@ -72,13 +72,13 @@
 [Merchants (lakh)] =
     DIVIDE ( [Registered Merchants], 1E5 )
 
-// folder: Latest Quarter, format: "₹"#,0
+// folder: Latest Quarter, format: """₹""#,0"
 [Value (Latest Qtr)] =
     VAR q = [Latest Quarter Date]
     RETURN
         CALCULATE ( [Transaction Value], 'Date'[Date] = q )
 
-// folder: Latest Quarter, format: "₹"#,0
+// folder: Latest Quarter, format: """₹""#,0"
 [Value (Same Qtr LY)] =
     VAR q = [Latest Quarter Date]
     RETURN
@@ -110,7 +110,7 @@
     RETURN
         IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
 
-// folder: Latest Quarter, format: "₹"#,0
+// folder: Latest Quarter, format: """₹""#,0"
 [Avg Ticket (Latest Qtr)] =
     DIVIDE ( [Value (Latest Qtr)], [Transactions (Latest Qtr)] )
 
@@ -147,19 +147,19 @@
     RETURN
         IF ( NOT ISBLANK ( LY ), DIVIDE ( Cur - LY, LY ) )
 
-// folder: Latest Quarter, format: "₹"#,0.00" lakh cr"
+// folder: Latest Quarter, format: """₹""#,0.00"" lakh cr"""
 [Value Latest Qtr (₹ lakh cr)] =
     DIVIDE ( [Value (Latest Qtr)], 1E12 )
 
-// folder: Latest Quarter, format: #,0" cr"
+// folder: Latest Quarter, format: "#,0"" cr"""
 [Transactions Latest Qtr (cr)] =
     DIVIDE ( [Transactions (Latest Qtr)], 1E7 )
 
-// folder: Latest Quarter, format: #,0.0" cr"
+// folder: Latest Quarter, format: "#,0.0"" cr"""
 [Users Latest Qtr (cr)] =
     DIVIDE ( [Registered Users], 1E7 )
 
-// folder: Latest Quarter, format: #,0.00" cr"
+// folder: Latest Quarter, format: "#,0.00"" cr"""
 [Merchants Latest Qtr (cr)] =
     DIVIDE ( [Registered Merchants], 1E7 )
 
@@ -205,7 +205,7 @@
         )
 
 // Same period one year back, limited to quarters that actually have data, so a part-year 2026 is compared with the same quarters of 2025
-// folder: Time Intelligence, format: "₹"#,0
+// folder: Time Intelligence, format: """₹""#,0"
 [Value PY] =
     VAR LastDataDay = EOMONTH ( CALCULATE ( MAX ( Payments[Quarter Start] ), REMOVEFILTERS () ), 2 )
     VAR DatesWithData = FILTER ( VALUES ( 'Date'[Date] ), 'Date'[Date] <= LastDataDay )
@@ -238,11 +238,11 @@
         IF ( NOT ISBLANK ( PQ ) && NOT ISBLANK ( [Transaction Value] ), DIVIDE ( [Transaction Value] - PQ, PQ ) )
 
 // Fiscal year to date, Indian FY ending 31 March
-// folder: Time Intelligence, format: "₹"#,0
+// folder: Time Intelligence, format: """₹""#,0"
 [Value FYTD] =
     IF ( NOT ISBLANK ( [Transaction Value] ), TOTALYTD ( [Transaction Value], 'Date'[Date], "3/31" ) )
 
-// folder: Time Intelligence, format: "₹"#,0
+// folder: Time Intelligence, format: """₹""#,0"
 [Value Rolling 4Q] =
     VAR LastDay = MAX ( 'Date'[Date] )
     RETURN
@@ -352,7 +352,7 @@
         CALCULATE ( [Utility Share], 'Date'[Date] = q )
 
 // Change in retail share against the same quarter a year earlier, in percentage points
-// folder: Payment Mix, format: +0.0" pp";-0.0" pp";0.0" pp"
+// folder: Payment Mix, format: "+0.0"" pp"";-0.0"" pp"";0.0"" pp"""
 [Retail Share Change YoY (pp)] =
     VAR q = [Mix Latest Quarter Date]
     VAR CurrentShare = CALCULATE ( [Retail Share], 'Date'[Date] = q )

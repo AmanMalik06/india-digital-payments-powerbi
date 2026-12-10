@@ -6,11 +6,11 @@ table Payments
 		displayFolder: Core
 
 	measure 'Transaction Value' = SUM ( Payments[Txn Value INR] )
-		formatString: "₹"#,0
+		formatString: """₹""#,0"
 		displayFolder: Core
 
 	measure 'Avg Ticket Size' = DIVIDE ( [Transaction Value], [Transactions] )
-		formatString: "₹"#,0
+		formatString: """₹""#,0"
 		displayFolder: Core
 
 	/// Last quarter with data in the current filter context. Users and merchants are running totals, so they are read at this quarter instead of being summed.
@@ -79,14 +79,14 @@ table Payments
 			VAR q = [Latest Quarter Date]
 			RETURN
 			    CALCULATE ( [Transaction Value], 'Date'[Date] = q )
-		formatString: "₹"#,0
+		formatString: """₹""#,0"
 		displayFolder: Latest Quarter
 
 	measure 'Value (Same Qtr LY)' =
 			VAR q = [Latest Quarter Date]
 			RETURN
 			    CALCULATE ( [Transaction Value], REMOVEFILTERS ( 'Date' ), 'Date'[Date] = EDATE ( q, -12 ) )
-		formatString: "₹"#,0
+		formatString: """₹""#,0"
 		displayFolder: Latest Quarter
 
 	measure 'Value YoY % (Latest Qtr)' =
@@ -120,7 +120,7 @@ table Payments
 		displayFolder: Latest Quarter
 
 	measure 'Avg Ticket (Latest Qtr)' = DIVIDE ( [Value (Latest Qtr)], [Transactions (Latest Qtr)] )
-		formatString: "₹"#,0
+		formatString: """₹""#,0"
 		displayFolder: Latest Quarter
 
 	measure 'Avg Ticket YoY % (Latest Qtr)' =
@@ -162,19 +162,19 @@ table Payments
 		displayFolder: Latest Quarter
 
 	measure 'Value Latest Qtr (₹ lakh cr)' = DIVIDE ( [Value (Latest Qtr)], 1E12 )
-		formatString: "₹"#,0.00" lakh cr"
+		formatString: """₹""#,0.00"" lakh cr"""
 		displayFolder: Latest Quarter
 
 	measure 'Transactions Latest Qtr (cr)' = DIVIDE ( [Transactions (Latest Qtr)], 1E7 )
-		formatString: #,0" cr"
+		formatString: "#,0"" cr"""
 		displayFolder: Latest Quarter
 
 	measure 'Users Latest Qtr (cr)' = DIVIDE ( [Registered Users], 1E7 )
-		formatString: #,0.0" cr"
+		formatString: "#,0.0"" cr"""
 		displayFolder: Latest Quarter
 
 	measure 'Merchants Latest Qtr (cr)' = DIVIDE ( [Registered Merchants], 1E7 )
-		formatString: #,0.00" cr"
+		formatString: "#,0.00"" cr"""
 		displayFolder: Latest Quarter
 
 	measure 'Value YoY Label' =
@@ -224,7 +224,7 @@ table Payments
 			VAR DatesWithData = FILTER ( VALUES ( 'Date'[Date] ), 'Date'[Date] <= LastDataDay )
 			RETURN
 			    IF ( NOT ISBLANK ( [Transaction Value] ), CALCULATE ( [Transaction Value], SAMEPERIODLASTYEAR ( DatesWithData ) ) )
-		formatString: "₹"#,0
+		formatString: """₹""#,0"
 		displayFolder: Time Intelligence
 
 	measure 'Value YoY %' =
@@ -259,14 +259,14 @@ table Payments
 	/// Fiscal year to date, Indian FY ending 31 March
 	measure 'Value FYTD' =
 			IF ( NOT ISBLANK ( [Transaction Value] ), TOTALYTD ( [Transaction Value], 'Date'[Date], "3/31" ) )
-		formatString: "₹"#,0
+		formatString: """₹""#,0"
 		displayFolder: Time Intelligence
 
 	measure 'Value Rolling 4Q' =
 			VAR LastDay = MAX ( 'Date'[Date] )
 			RETURN
 			    IF ( NOT ISBLANK ( [Transaction Value] ), CALCULATE ( [Transaction Value], DATESINPERIOD ( 'Date'[Date], LastDay, -12, MONTH ) ) )
-		formatString: "₹"#,0
+		formatString: """₹""#,0"
 		displayFolder: Time Intelligence
 
 	measure 'Value Rolling 4Q (₹ lakh cr)' = DIVIDE ( [Value Rolling 4Q], 1E12 )
