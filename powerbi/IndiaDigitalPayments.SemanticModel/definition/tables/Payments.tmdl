@@ -342,7 +342,7 @@ table Payments
 	measure 'Top States Title' = "Top 10 states by transaction value (₹ lakh cr), " & [Years in View]
 		displayFolder: Dynamic
 
-	measure 'Top Districts Title' = "Top 15 districts by transaction value (₹ crore), " & [Years in View]
+	measure 'Top Districts Title' = "Top 15 districts by transaction value (₹ lakh cr), " & [Years in View]
 		displayFolder: Dynamic
 
 	measure 'Ticket Title' = "Average ticket size (₹), " & [Years in View]

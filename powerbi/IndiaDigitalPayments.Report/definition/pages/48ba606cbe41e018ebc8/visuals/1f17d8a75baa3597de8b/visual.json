@@ -27,8 +27,7 @@
                 }
               },
               "queryRef": "State.Region",
-              "nativeQueryRef": "Region",
-              "active": true
+              "nativeQueryRef": "Region"
             }
           ]
         },
@@ -46,8 +45,7 @@
                 }
               },
               "queryRef": "Date.Year",
-              "nativeQueryRef": "Year",
-              "active": true
+              "nativeQueryRef": "Year"
             }
           ]
         },

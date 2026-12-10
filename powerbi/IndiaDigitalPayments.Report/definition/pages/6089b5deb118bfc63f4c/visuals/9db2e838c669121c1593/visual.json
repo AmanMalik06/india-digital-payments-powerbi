@@ -42,11 +42,11 @@
                       "Entity": "Payments"
                     }
                   },
-                  "Property": "Value (₹ cr)"
+                  "Property": "Value (₹ lakh cr)"
                 }
               },
-              "queryRef": "Payments.Value (₹ cr)",
-              "nativeQueryRef": "Value (₹ cr)"
+              "queryRef": "Payments.Value (₹ lakh cr)",
+              "nativeQueryRef": "Value (₹ lakh cr)"
             }
           ]
         }
@@ -61,7 +61,7 @@
                     "Entity": "Payments"
                   }
                 },
-                "Property": "Value (₹ cr)"
+                "Property": "Value (₹ lakh cr)"
               }
             },
             "direction": "Descending"
@@ -98,19 +98,6 @@
       ]
     },
     "objects": {
-      "categoryAxis": [
-        {
-          "properties": {
-            "showAxisTitle": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
       "valueAxis": [
         {
           "properties": {
@@ -131,6 +118,40 @@
           }
         }
       ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "innerPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "12L"
+                }
+              }
+            },
+            "maxMarginFactor": {
+              "expr": {
+                "Literal": {
+                  "Value": "45L"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9.0D"
+                }
+              }
+            }
+          }
+        }
+      ],
       "labels": [
         {
           "properties": {
@@ -138,6 +159,20 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1.0D"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9.0D"
                 }
               }
             }
@@ -205,7 +240,7 @@
                                 "Source": "m"
                               }
                             },
-                            "Property": "Value (₹ cr)"
+                            "Property": "Value (₹ lakh cr)"
                           }
                         }
                       }

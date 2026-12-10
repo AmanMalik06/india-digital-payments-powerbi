@@ -318,7 +318,7 @@
 
 // folder: Dynamic
 [Top Districts Title] =
-    "Top 15 districts by transaction value (₹ crore), " & [Years in View]
+    "Top 15 districts by transaction value (₹ lakh cr), " & [Years in View]
 
 // folder: Dynamic
 [Ticket Title] =

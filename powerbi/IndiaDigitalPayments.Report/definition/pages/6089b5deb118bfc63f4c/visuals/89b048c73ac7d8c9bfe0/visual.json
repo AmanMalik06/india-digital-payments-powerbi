@@ -27,8 +27,7 @@
                 }
               },
               "queryRef": "District.District",
-              "nativeQueryRef": "District",
-              "active": true
+              "nativeQueryRef": "District"
             },
             {
               "field": {
@@ -42,8 +41,7 @@
                 }
               },
               "queryRef": "State.State",
-              "nativeQueryRef": "State",
-              "active": true
+              "nativeQueryRef": "State"
             },
             {
               "field": {

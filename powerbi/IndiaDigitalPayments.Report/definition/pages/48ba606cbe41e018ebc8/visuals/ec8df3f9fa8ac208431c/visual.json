@@ -23,11 +23,11 @@
                       "Entity": "Date"
                     }
                   },
-                  "Property": "Year Quarter"
+                  "Property": "Quarter Start"
                 }
               },
-              "queryRef": "Date.Year Quarter",
-              "nativeQueryRef": "Year Quarter",
+              "queryRef": "Date.Quarter Start",
+              "nativeQueryRef": "Quarter Start",
               "active": true
             }
           ]
@@ -80,7 +80,7 @@
                     "Entity": "Date"
                   }
                 },
-                "Property": "Year Quarter"
+                "Property": "Quarter Start"
               }
             },
             "direction": "Ascending"
@@ -119,6 +119,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Scalar'"
                 }
               }
             }

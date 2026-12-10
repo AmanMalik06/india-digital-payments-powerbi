@@ -3,9 +3,9 @@
   "name": "1ff60a91ba5c6a7fe236",
   "position": {
     "x": 650,
-    "y": 206,
+    "y": 204,
     "z": 17000,
-    "height": 250,
+    "height": 236,
     "width": 606,
     "tabOrder": 17000
   },
@@ -23,11 +23,11 @@
                       "Entity": "Date"
                     }
                   },
-                  "Property": "Year Quarter"
+                  "Property": "Quarter Start"
                 }
               },
-              "queryRef": "Date.Year Quarter",
-              "nativeQueryRef": "Year Quarter",
+              "queryRef": "Date.Quarter Start",
+              "nativeQueryRef": "Quarter Start",
               "active": true
             }
           ]
@@ -61,7 +61,7 @@
                     "Entity": "Date"
                   }
                 },
-                "Property": "Year Quarter"
+                "Property": "Quarter Start"
               }
             },
             "direction": "Ascending"
@@ -118,6 +118,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Scalar'"
                 }
               }
             }
