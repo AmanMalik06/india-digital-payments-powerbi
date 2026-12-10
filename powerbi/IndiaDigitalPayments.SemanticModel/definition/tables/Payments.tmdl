@@ -316,6 +316,38 @@ table Payments
 		formatString: #,0
 		displayFolder: Share & Rank
 
+	/// Whatever the metric picker on the Overview page is set to
+	measure 'Selected Metric' =
+			SWITCH (
+			    SELECTEDVALUE ( Metric[Metric], "Transaction value (₹ lakh cr)" ),
+			    "Transaction value (₹ lakh cr)", [Value (₹ lakh cr)],
+			    "Transactions (crore)", [Transactions (cr)],
+			    "Average ticket size (₹)", [Avg Ticket Size],
+			    "Transactions per user", [Txns per User (Qtr)]
+			)
+		formatString: #,0.0
+		displayFolder: Dynamic
+
+	measure 'Selected Metric Title' =
+			SELECTEDVALUE ( Metric[Metric], "Transaction value (₹ lakh cr)" ) & " per quarter, " & [Years in View]
+		displayFolder: Dynamic
+
+	measure 'Years in View' =
+			VAR FirstYear = YEAR ( MIN ( Payments[Quarter Start] ) )
+			VAR LastYear = YEAR ( [Latest Quarter Date] )
+			RETURN
+			    IF ( FirstYear = LastYear, FORMAT ( FirstYear, "0" ), FirstYear & "-" & LastYear )
+		displayFolder: Dynamic
+
+	measure 'Top States Title' = "Top 10 states by transaction value (₹ lakh cr), " & [Years in View]
+		displayFolder: Dynamic
+
+	measure 'Top Districts Title' = "Top 15 districts by transaction value (₹ crore), " & [Years in View]
+		displayFolder: Dynamic
+
+	measure 'Ticket Title' = "Average ticket size (₹), " & [Years in View]
+		displayFolder: Dynamic
+
 	column 'District Key'
 		dataType: string
 		isHidden

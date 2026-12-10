@@ -4,10 +4,10 @@
   "position": {
     "x": 650,
     "y": 206,
-    "z": 16000,
+    "z": 17000,
     "height": 250,
     "width": 606,
-    "tabOrder": 16000
+    "tabOrder": 17000
   },
   "visual": {
     "visualType": "lineChart",
@@ -83,8 +83,13 @@
             },
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'Average ticket size (₹ per transaction)'"
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Payments"
+                    }
+                  },
+                  "Property": "Ticket Title"
                 }
               }
             }

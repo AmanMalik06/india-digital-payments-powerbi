@@ -42,11 +42,11 @@
                       "Entity": "Payments"
                     }
                   },
-                  "Property": "Value (₹ lakh cr)"
+                  "Property": "Selected Metric"
                 }
               },
-              "queryRef": "Payments.Value (₹ lakh cr)",
-              "nativeQueryRef": "Value (₹ lakh cr)"
+              "queryRef": "Payments.Selected Metric",
+              "nativeQueryRef": "Selected Metric"
             }
           ]
         }
@@ -83,8 +83,13 @@
             },
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'Transaction value per quarter (₹ lakh crore)'"
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Payments"
+                    }
+                  },
+                  "Property": "Selected Metric Title"
                 }
               }
             }

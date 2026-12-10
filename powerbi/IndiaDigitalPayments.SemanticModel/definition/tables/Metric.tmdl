@@ -1,0 +1,33 @@
+/// Small helper table behind the metric picker on the Overview page. Not related to anything on purpose.
+table Metric
+
+	column Metric
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Metric
+		sortByColumn: 'Metric Order'
+
+	column 'Metric Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Metric Order
+
+	partition Metric = m
+		mode: import
+		source = ```
+				let
+				    Source = #table(
+				        type table [Metric = text, #"Metric Order" = Int64.Type],
+				        {
+				            {"Transaction value (₹ lakh cr)", 1},
+				            {"Transactions (crore)", 2},
+				            {"Average ticket size (₹)", 3},
+				            {"Transactions per user", 4}
+				        }
+				    )
+				in
+				    Source
+				```
+

@@ -13,7 +13,7 @@ The report answers a few simple questions:
 
 | Page | What it shows |
 |---|---|
-| **Overview** | Latest-quarter KPIs with change vs the same quarter last year, value trend, average ticket size trend, top 10 states, payment mix by year |
+| **Overview** | Latest-quarter KPIs with change vs the same quarter last year, a trend chart with a metric picker (value, transactions, ticket size, transactions per user), average ticket size trend, top 10 states, payment mix by year |
 | **States** | Scorecard for all 36 states and UTs: value, share of India, growth, average ticket, transactions per user, merchants per 1,000 users |
 | **Payment Mix** | P2P vs Retail (merchant) vs Utility share over time, by region and by state |
 | **Districts** | Top 15 districts, how concentrated the value is, and a searchable table of all 790 districts |
@@ -81,7 +81,7 @@ The Date table is built in Power Query, runs from Jan 2018 to Dec 2026 and is ma
 
 ## DAX
 
-There are 60 measures, grouped into display folders (Core, Latest Quarter, Time Intelligence, Share & Rank, Payment Mix, Labels, Display Units). The full list is in [`dax/measures.dax`](dax/measures.dax). A few that took some thought:
+There are 66 measures, grouped into display folders (Core, Latest Quarter, Time Intelligence, Share & Rank, Payment Mix, Dynamic, Labels, Display Units). The full list is in [`dax/measures.dax`](dax/measures.dax). A few that took some thought:
 
 **Registered users are running totals**, so summing them across quarters would be wrong. The measure reads the value at the last quarter in the current filter instead (a semi-additive measure):
 
@@ -119,6 +119,8 @@ VAR Running =
 RETURN
     IF ( NOT ISBLANK ( Half ), COUNTROWS ( FILTER ( Running, [@Cumulative] < Half ) ) + 1 )
 ```
+
+The Overview trend chart is driven by a small disconnected `Metric` table and a `SWITCH` measure, so one dropdown swaps what the chart shows, and chart titles are measures too, so they say which years are in view.
 
 Other measures cover QoQ growth, Indian fiscal year to date (`TOTALYTD` with a 31 March year end), a rolling four-quarter total, share of India, state rank and the payment mix shares.
 

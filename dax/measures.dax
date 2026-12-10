@@ -290,6 +290,40 @@
 [Districts with Payments] =
     CALCULATE ( DISTINCTCOUNT ( Payments[District Key] ), Payments[Txn Count] > 0 )
 
+// Whatever the metric picker on the Overview page is set to
+// folder: Dynamic, format: #,0.0
+[Selected Metric] =
+    SWITCH (
+        SELECTEDVALUE ( Metric[Metric], "Transaction value (₹ lakh cr)" ),
+        "Transaction value (₹ lakh cr)", [Value (₹ lakh cr)],
+        "Transactions (crore)", [Transactions (cr)],
+        "Average ticket size (₹)", [Avg Ticket Size],
+        "Transactions per user", [Txns per User (Qtr)]
+    )
+
+// folder: Dynamic
+[Selected Metric Title] =
+    SELECTEDVALUE ( Metric[Metric], "Transaction value (₹ lakh cr)" ) & " per quarter, " & [Years in View]
+
+// folder: Dynamic
+[Years in View] =
+    VAR FirstYear = YEAR ( MIN ( Payments[Quarter Start] ) )
+    VAR LastYear = YEAR ( [Latest Quarter Date] )
+    RETURN
+        IF ( FirstYear = LastYear, FORMAT ( FirstYear, "0" ), FirstYear & "-" & LastYear )
+
+// folder: Dynamic
+[Top States Title] =
+    "Top 10 states by transaction value (₹ lakh cr), " & [Years in View]
+
+// folder: Dynamic
+[Top Districts Title] =
+    "Top 15 districts by transaction value (₹ crore), " & [Years in View]
+
+// folder: Dynamic
+[Ticket Title] =
+    "Average ticket size (₹), " & [Years in View]
+
 // ===== Category Payments ===========================================
 
 // folder: Payment Mix, format: #,0

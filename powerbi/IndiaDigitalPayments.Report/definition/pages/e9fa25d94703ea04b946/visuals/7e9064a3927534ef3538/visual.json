@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Quarterly PhonePe Pulse data. Value and transaction cards show the latest quarter in the current filter.",
+                    "value": "Cards show the latest quarter in your filter. Use the dropdown on the left chart to switch metric, and click any bar to filter the page.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",

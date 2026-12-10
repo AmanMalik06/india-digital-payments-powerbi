@@ -83,8 +83,13 @@
             },
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'Top 15 districts by transaction value (₹ crore)'"
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Payments"
+                    }
+                  },
+                  "Property": "Top Districts Title"
                 }
               }
             }

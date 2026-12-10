@@ -7,11 +7,12 @@ model Model
 		legacyRedirects
 		returnErrorValuesAsNull
 
-annotation PBI_QueryOrder = ["DataFolder","Payments","Category Payments","State","District","Date"]
+annotation PBI_QueryOrder = ["DataFolder","Payments","Category Payments","State","District","Date","Metric"]
 
 ref table Payments
 ref table 'Category Payments'
 ref table State
 ref table District
 ref table Date
+ref table Metric
 
