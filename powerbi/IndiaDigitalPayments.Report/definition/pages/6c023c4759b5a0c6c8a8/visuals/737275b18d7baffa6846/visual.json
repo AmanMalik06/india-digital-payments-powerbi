@@ -84,7 +84,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Most active users: transactions per registered user per quarter'"
+                  "Value": "'Where people use it most: transactions per user per quarter'"
                 }
               }
             }

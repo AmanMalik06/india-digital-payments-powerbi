@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "P2P = money sent to people, Retail = payments to merchants, Utility = bills and recharges. Pulse gives counts only for this split.",
+                    "value": "P2P is money sent to people, Retail is paying a shop, Utility is bills and recharges. Pulse only gives counts for this split.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",

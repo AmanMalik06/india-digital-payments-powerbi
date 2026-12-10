@@ -84,7 +84,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Where merchant payments dominate: retail share by state (top 10)'"
+                  "Value": "'States where paying shops is most common (top 10 by retail share)'"
                 }
               }
             }

@@ -84,7 +84,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Fastest growing: value vs same period last year'"
+                  "Value": "'Growing fastest: value vs the same period last year'"
                 }
               }
             }

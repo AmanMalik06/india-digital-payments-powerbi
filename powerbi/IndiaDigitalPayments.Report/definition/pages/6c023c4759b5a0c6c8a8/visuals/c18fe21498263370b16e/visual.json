@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Pick a year to compare states. Growth compares the same quarters a year earlier, so 2026 (Q1-Q3) is checked against Q1-Q3 2025.",
+                    "value": "Pick a year to compare states. Growth is vs the same quarters a year before, so 2026 (Q1-Q3 only) is compared with Q1-Q3 2025.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",

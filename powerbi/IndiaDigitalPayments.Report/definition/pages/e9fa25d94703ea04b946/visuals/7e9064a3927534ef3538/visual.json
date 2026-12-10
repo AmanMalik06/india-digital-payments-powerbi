@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Cards show the latest quarter in your filter. Use the dropdown on the left chart to switch metric, and click any bar to filter the page.",
+                    "value": "Cards show the latest quarter in what you've filtered. Use the dropdown to switch the left chart, or click a bar to filter.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",

@@ -87,7 +87,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Retail share vs a year ago'"
+                  "Value": "'Retail share, change from a year ago'"
                 }
               }
             }
